@@ -1,0 +1,2276 @@
+<!DOCTYPE html>
+<!-- saved from url=(0074)file:///C:/Users/Leonardo%20trentini/Downloads/mapa-astral-completo_1.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Astral Completo | Sua Jornada Celestial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Mapa Astral Completo _ Sua Jornada Celestial_files/css2" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F4E4BC;
+            --gold-dark: #8B7355;
+            --deep-purple: #1a0a2e;
+            --purple-mid: #2d1b4e;
+            --purple-light: #4a2c7a;
+            --cosmic-blue: #0f0c29;
+            --star-white: #fff9e6;
+            --mystic-pink: #ff6b9d;
+            --fire: #e74c3c;
+            --earth: #27ae60;
+            --air: #3498db;
+            --water: #9b59b6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Crimson Pro', 'Cormorant Garamond', Georgia, serif;
+            background: var(--cosmic-blue);
+            color: var(--star-white);
+            min-height: 100vh;
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+
+        /* Animated starfield background */
+        .starfield {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .star {
+            position: absolute;
+            background: var(--star-white);
+            border-radius: 50%;
+            animation: twinkle var(--duration) ease-in-out infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: var(--opacity); transform: scale(1); }
+            50% { opacity: 0.2; transform: scale(0.8); }
+        }
+
+        /* Main container */
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .zodiac-wheel {
+            width: 180px;
+            height: 180px;
+            margin-bottom: 40px;
+            animation: rotate 60s linear infinite;
+            filter: drop-shadow(0 0 30px rgba(212, 175, 55, 0.3));
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .headline {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            color: var(--gold);
+            text-shadow: 0 0 40px rgba(212, 175, 55, 0.5);
+            margin-bottom: 20px;
+            letter-spacing: 0.05em;
+        }
+
+        .subheadline {
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            font-weight: 400;
+            font-style: italic;
+            color: var(--gold-light);
+            margin-bottom: 40px;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        .cta-arrow {
+            animation: bounce 2s ease-in-out infinite;
+            cursor: pointer;
+            color: var(--gold);
+            font-size: 2rem;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(10px); }
+        }
+
+        /* Form Section */
+        .form-section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+        }
+
+        .form-container {
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.9) 0%, rgba(26, 10, 46, 0.95) 100%);
+            border: 1px solid var(--gold-dark);
+            border-radius: 20px;
+            padding: 50px 40px;
+            max-width: 480px;
+            width: 100%;
+            box-shadow: 
+                0 25px 80px rgba(0, 0, 0, 0.5),
+                inset 0 1px 0 rgba(212, 175, 55, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .form-container::before {
+            content: '✧';
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 1.5rem;
+            color: var(--gold);
+            opacity: 0.5;
+        }
+
+        .form-container::after {
+            content: '✧';
+            position: absolute;
+            bottom: 20px;
+            left: 30px;
+            font-size: 1.5rem;
+            color: var(--gold);
+            opacity: 0.5;
+        }
+
+        .form-title {
+            font-family: 'Cinzel', serif;
+            font-size: 1.6rem;
+            color: var(--gold);
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .form-subtitle {
+            text-align: center;
+            color: var(--gold-light);
+            font-style: italic;
+            margin-bottom: 35px;
+            font-size: 1.05rem;
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        .form-group label {
+            display: block;
+            font-family: 'Cinzel', serif;
+            font-size: 0.85rem;
+            color: var(--gold);
+            margin-bottom: 8px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 14px 18px;
+            background: rgba(15, 12, 41, 0.8);
+            border: 1px solid var(--gold-dark);
+            border-radius: 10px;
+            color: var(--star-white);
+            font-family: 'Crimson Pro', serif;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .form-group input::placeholder {
+            color: rgba(255, 249, 230, 0.4);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        @media (max-width: 500px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 18px 40px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+            border: none;
+            border-radius: 50px;
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--deep-purple);
+            cursor: pointer;
+            transition: all 0.4s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-top: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .submit-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .submit-btn:hover::before {
+            left: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4);
+        }
+
+        /* ====================== */
+        /* RESULT SECTION - GIANT */
+        /* ====================== */
+        .result-section {
+            display: none;
+            padding: 40px 20px 80px;
+        }
+
+        .result-section.active {
+            display: block;
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Result Header */
+        .result-header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.6) 0%, rgba(26, 10, 46, 0.8) 100%);
+            border-radius: 30px;
+            border: 1px solid var(--gold-dark);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .result-header::before {
+            content: '☆';
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            font-size: 1.5rem;
+            color: var(--gold);
+            opacity: 0.4;
+        }
+
+        .result-header::after {
+            content: '☆';
+            position: absolute;
+            bottom: 20px;
+            right: 30px;
+            font-size: 1.5rem;
+            color: var(--gold);
+            opacity: 0.4;
+        }
+
+        .result-greeting {
+            font-size: 1.1rem;
+            color: var(--gold-light);
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            margin-bottom: 15px;
+        }
+
+        .result-title {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            color: var(--gold);
+            margin-bottom: 15px;
+            text-shadow: 0 0 30px rgba(212, 175, 55, 0.4);
+        }
+
+        .result-name {
+            font-size: 1.2rem;
+            color: var(--gold-light);
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .birth-info {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            font-size: 1rem;
+            color: rgba(255, 249, 230, 0.7);
+        }
+
+        .birth-info span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Chart Container */
+        .chart-section {
+            margin-bottom: 70px;
+        }
+
+        .section-title {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color: var(--gold);
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .section-title::before,
+        .section-title::after {
+            content: '—';
+            margin: 0 15px;
+            opacity: 0.5;
+        }
+
+        .chart-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .natal-chart {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            aspect-ratio: 1;
+            filter: drop-shadow(0 0 40px rgba(212, 175, 55, 0.2));
+        }
+
+        .chart-legend {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            font-size: 0.95rem;
+            color: var(--gold-light);
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .legend-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        /* Big Three Section */
+        .big-three-section {
+            margin-bottom: 70px;
+        }
+
+        .big-three-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        @media (max-width: 800px) {
+            .big-three-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .big-three-card {
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.8) 0%, rgba(26, 10, 46, 0.9) 100%);
+            border: 1px solid var(--gold-dark);
+            border-radius: 20px;
+            padding: 35px 25px;
+            text-align: center;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .big-three-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gold);
+        }
+
+        .big-three-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--gold);
+            box-shadow: 0 20px 50px rgba(212, 175, 55, 0.2);
+        }
+
+        .big-three-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .big-three-label {
+            font-family: 'Cinzel', serif;
+            font-size: 0.85rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-bottom: 8px;
+        }
+
+        .big-three-sign {
+            font-family: 'Cinzel', serif;
+            font-size: 1.6rem;
+            color: var(--star-white);
+            margin-bottom: 5px;
+        }
+
+        .big-three-symbol {
+            font-size: 2rem;
+            color: var(--gold);
+        }
+
+        /* Detailed Sections */
+        .detail-section {
+            margin-bottom: 60px;
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.6) 0%, rgba(26, 10, 46, 0.8) 100%);
+            border: 1px solid var(--gold-dark);
+            border-radius: 25px;
+            padding: 45px 40px;
+            position: relative;
+        }
+
+        @media (max-width: 600px) {
+            .detail-section {
+                padding: 35px 25px;
+            }
+        }
+
+        .detail-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .detail-icon {
+            font-size: 2.5rem;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 50%;
+            border: 1px solid var(--gold-dark);
+        }
+
+        .detail-title-group {
+            flex: 1;
+        }
+
+        .detail-title {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 5px;
+        }
+
+        .detail-subtitle {
+            font-size: 1.1rem;
+            color: var(--gold-light);
+            font-style: italic;
+        }
+
+        .detail-content {
+            font-size: 1.1rem;
+            line-height: 1.9;
+            color: rgba(255, 249, 230, 0.9);
+        }
+
+        .detail-content p {
+            margin-bottom: 20px;
+        }
+
+        .detail-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight-box {
+            background: rgba(212, 175, 55, 0.1);
+            border-left: 4px solid var(--gold);
+            padding: 20px 25px;
+            margin: 25px 0;
+            border-radius: 0 15px 15px 0;
+            font-style: italic;
+        }
+
+        .trait-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .trait-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 18px;
+            background: rgba(15, 12, 41, 0.5);
+            border-radius: 10px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .trait-icon {
+            color: var(--gold);
+            font-size: 1.1rem;
+        }
+
+        /* Planets Section */
+        .planets-section {
+            margin-bottom: 60px;
+        }
+
+        .planets-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .planet-card {
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.7) 0%, rgba(26, 10, 46, 0.85) 100%);
+            border: 1px solid var(--gold-dark);
+            border-radius: 18px;
+            padding: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .planet-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold);
+        }
+
+        .planet-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 18px;
+        }
+
+        .planet-symbol {
+            font-size: 1.8rem;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(212, 175, 55, 0.15);
+            border-radius: 50%;
+        }
+
+        .planet-info h4 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            color: var(--gold);
+            margin-bottom: 3px;
+        }
+
+        .planet-info span {
+            font-size: 1.2rem;
+            color: var(--star-white);
+        }
+
+        .planet-meaning {
+            font-size: 0.9rem;
+            color: rgba(255, 249, 230, 0.6);
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+
+        .planet-description {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: rgba(255, 249, 230, 0.85);
+        }
+
+        /* Houses Section */
+        .houses-section {
+            margin-bottom: 60px;
+        }
+
+        .houses-intro {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            font-size: 1.1rem;
+            color: var(--gold-light);
+            font-style: italic;
+        }
+
+        .houses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .house-card {
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.6) 0%, rgba(26, 10, 46, 0.75) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .house-card:hover {
+            border-color: var(--gold);
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.8) 0%, rgba(26, 10, 46, 0.9) 100%);
+        }
+
+        .house-number {
+            font-family: 'Cinzel', serif;
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 5px;
+        }
+
+        .house-name {
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            color: var(--gold-light);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 8px;
+        }
+
+        .house-sign {
+            font-size: 1.15rem;
+            color: var(--star-white);
+            margin-bottom: 12px;
+        }
+
+        .house-description {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: rgba(255, 249, 230, 0.8);
+        }
+
+        /* Elements Section */
+        .elements-section {
+            margin-bottom: 60px;
+        }
+
+        .elements-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        @media (max-width: 700px) {
+            .elements-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .element-card {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 15px;
+            border: 1px solid;
+            transition: all 0.3s ease;
+        }
+
+        .element-card.fire {
+            background: rgba(231, 76, 60, 0.15);
+            border-color: rgba(231, 76, 60, 0.4);
+        }
+
+        .element-card.earth {
+            background: rgba(39, 174, 96, 0.15);
+            border-color: rgba(39, 174, 96, 0.4);
+        }
+
+        .element-card.air {
+            background: rgba(52, 152, 219, 0.15);
+            border-color: rgba(52, 152, 219, 0.4);
+        }
+
+        .element-card.water {
+            background: rgba(155, 89, 182, 0.15);
+            border-color: rgba(155, 89, 182, 0.4);
+        }
+
+        .element-icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .element-name {
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            color: var(--gold);
+            margin-bottom: 5px;
+        }
+
+        .element-count {
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--star-white);
+        }
+
+        .element-bar {
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            margin-top: 12px;
+            overflow: hidden;
+        }
+
+        .element-fill {
+            height: 100%;
+            border-radius: 3px;
+            transition: width 1s ease;
+        }
+
+        .element-card.fire .element-fill { background: var(--fire); }
+        .element-card.earth .element-fill { background: var(--earth); }
+        .element-card.air .element-fill { background: var(--air); }
+        .element-card.water .element-fill { background: var(--water); }
+
+        .element-analysis {
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.6) 0%, rgba(26, 10, 46, 0.8) 100%);
+            border: 1px solid var(--gold-dark);
+            border-radius: 20px;
+            padding: 35px;
+        }
+
+        .element-analysis h4 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.3rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .element-analysis p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: rgba(255, 249, 230, 0.9);
+        }
+
+        /* Modalities Section */
+        .modalities-section {
+            margin-bottom: 60px;
+        }
+
+        .modalities-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .modalities-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .modality-card {
+            text-align: center;
+            padding: 35px 25px;
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.7) 0%, rgba(26, 10, 46, 0.85) 100%);
+            border: 1px solid var(--gold-dark);
+            border-radius: 18px;
+        }
+
+        .modality-name {
+            font-family: 'Cinzel', serif;
+            font-size: 1.2rem;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        .modality-count {
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: var(--star-white);
+            margin-bottom: 10px;
+        }
+
+        .modality-signs {
+            font-size: 0.95rem;
+            color: rgba(255, 249, 230, 0.7);
+        }
+
+        /* Aspects Section */
+        .aspects-section {
+            margin-bottom: 60px;
+        }
+
+        .aspects-grid {
+            display: grid;
+            gap: 18px;
+        }
+
+        .aspect-card {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 22px 28px;
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.6) 0%, rgba(26, 10, 46, 0.75) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .aspect-card:hover {
+            border-color: var(--gold);
+            transform: translateX(5px);
+        }
+
+        .aspect-type {
+            font-size: 1.8rem;
+            width: 50px;
+            text-align: center;
+        }
+
+        .aspect-planets {
+            flex: 1;
+        }
+
+        .aspect-planets strong {
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            color: var(--gold);
+        }
+
+        .aspect-name {
+            font-size: 0.9rem;
+            color: var(--gold-light);
+            margin-top: 3px;
+        }
+
+        .aspect-meaning {
+            font-size: 0.95rem;
+            color: rgba(255, 249, 230, 0.8);
+            max-width: 400px;
+        }
+
+        .aspect-card.harmonious {
+            border-left: 4px solid var(--earth);
+        }
+
+        .aspect-card.challenging {
+            border-left: 4px solid var(--fire);
+        }
+
+        /* Life Areas Section */
+        .life-areas-section {
+            margin-bottom: 60px;
+        }
+
+        .life-area {
+            margin-bottom: 35px;
+            padding: 35px;
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.6) 0%, rgba(26, 10, 46, 0.8) 100%);
+            border: 1px solid var(--gold-dark);
+            border-radius: 20px;
+        }
+
+        .life-area:last-child {
+            margin-bottom: 0;
+        }
+
+        .life-area-header {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 20px;
+        }
+
+        .life-area-icon {
+            font-size: 2rem;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 15px;
+            border: 1px solid var(--gold-dark);
+        }
+
+        .life-area-title {
+            font-family: 'Cinzel', serif;
+            font-size: 1.4rem;
+            color: var(--gold);
+        }
+
+        .life-area-content {
+            font-size: 1.05rem;
+            line-height: 1.85;
+            color: rgba(255, 249, 230, 0.9);
+        }
+
+        .life-area-content p {
+            margin-bottom: 15px;
+        }
+
+        /* Transits Section */
+        .transits-section {
+            margin-bottom: 60px;
+        }
+
+        .transits-intro {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            font-size: 1.1rem;
+            color: var(--gold-light);
+            font-style: italic;
+        }
+
+        .transit-card {
+            margin-bottom: 25px;
+            padding: 30px;
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.6) 0%, rgba(26, 10, 46, 0.8) 100%);
+            border: 1px solid var(--gold-dark);
+            border-radius: 18px;
+        }
+
+        .transit-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .transit-title {
+            font-family: 'Cinzel', serif;
+            font-size: 1.2rem;
+            color: var(--gold);
+        }
+
+        .transit-period {
+            font-size: 0.9rem;
+            color: var(--gold-light);
+            padding: 5px 15px;
+            background: rgba(212, 175, 55, 0.15);
+            border-radius: 20px;
+        }
+
+        .transit-description {
+            font-size: 1.02rem;
+            line-height: 1.8;
+            color: rgba(255, 249, 230, 0.9);
+        }
+
+        /* Strengths & Challenges */
+        .strengths-challenges-section {
+            margin-bottom: 60px;
+        }
+
+        .sc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 700px) {
+            .sc-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .sc-card {
+            padding: 35px;
+            border-radius: 20px;
+            border: 1px solid;
+        }
+
+        .sc-card.strengths {
+            background: rgba(39, 174, 96, 0.1);
+            border-color: rgba(39, 174, 96, 0.3);
+        }
+
+        .sc-card.challenges {
+            background: rgba(231, 76, 60, 0.1);
+            border-color: rgba(231, 76, 60, 0.3);
+        }
+
+        .sc-title {
+            font-family: 'Cinzel', serif;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+        }
+
+        .sc-card.strengths .sc-title { color: var(--earth); }
+        .sc-card.challenges .sc-title { color: var(--fire); }
+
+        .sc-list {
+            list-style: none;
+        }
+
+        .sc-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 1.02rem;
+            color: rgba(255, 249, 230, 0.9);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .sc-list li:last-child {
+            border-bottom: none;
+        }
+
+        .sc-list .icon {
+            font-size: 1.1rem;
+            margin-top: 2px;
+        }
+
+        /* Final Message */
+        .final-message {
+            text-align: center;
+            padding: 60px 40px;
+            background: linear-gradient(135deg, rgba(45, 27, 78, 0.8) 0%, rgba(26, 10, 46, 0.95) 100%);
+            border: 1px solid var(--gold);
+            border-radius: 25px;
+            margin-top: 60px;
+        }
+
+        .final-message h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin-bottom: 25px;
+        }
+
+        .final-message p {
+            font-size: 1.15rem;
+            line-height: 1.9;
+            color: var(--gold-light);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .final-symbol {
+            font-size: 3rem;
+            color: var(--gold);
+            margin-top: 30px;
+            opacity: 0.7;
+        }
+
+        /* Loading overlay */
+        .loading-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 12, 41, 0.98);
+            z-index: 1000;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .loading-overlay.active {
+            display: flex;
+        }
+
+        .loading-animation {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            margin-bottom: 40px;
+        }
+
+        .loading-ring {
+            position: absolute;
+            border: 2px solid transparent;
+            border-radius: 50%;
+            animation: loadingRotate linear infinite;
+        }
+
+        .loading-ring:nth-child(1) {
+            width: 150px;
+            height: 150px;
+            border-top-color: var(--gold);
+            animation-duration: 2s;
+        }
+
+        .loading-ring:nth-child(2) {
+            width: 120px;
+            height: 120px;
+            top: 15px;
+            left: 15px;
+            border-right-color: var(--gold-light);
+            animation-duration: 1.5s;
+            animation-direction: reverse;
+        }
+
+        .loading-ring:nth-child(3) {
+            width: 90px;
+            height: 90px;
+            top: 30px;
+            left: 30px;
+            border-bottom-color: var(--mystic-pink);
+            animation-duration: 1s;
+        }
+
+        .loading-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 2rem;
+            color: var(--gold);
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+
+        @keyframes loadingRotate {
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+            50% { opacity: 0.5; transform: translate(-50%, -50%) scale(0.9); }
+        }
+
+        .loading-text {
+            font-family: 'Cinzel', serif;
+            font-size: 1.4rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .loading-subtext {
+            font-size: 1rem;
+            color: var(--gold-light);
+            font-style: italic;
+            animation: fadeInOut 3s ease-in-out infinite;
+        }
+
+        @keyframes fadeInOut {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: rgba(255, 249, 230, 0.4);
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Starfield Background -->
+    <div class="starfield" id="starfield"><div class="star" style="left: 85.2721%; top: 32.5774%; width: 2.7757px; height: 2.7757px; --duration: 2.183963489876398s; --opacity: 0.614290422359467; animation-delay: 1.42988s;"></div><div class="star" style="left: 74.6157%; top: 65.464%; width: 3.43375px; height: 3.43375px; --duration: 4.093611683552224s; --opacity: 0.7196292753721997; animation-delay: 2.49449s;"></div><div class="star" style="left: 70.4719%; top: 75.6622%; width: 3.06611px; height: 3.06611px; --duration: 3.0107498200891323s; --opacity: 0.6508299059273912; animation-delay: 1.82987s;"></div><div class="star" style="left: 9.97592%; top: 49.5129%; width: 3.0036px; height: 3.0036px; --duration: 3.4366477644678057s; --opacity: 0.7306724401458892; animation-delay: 1.56095s;"></div><div class="star" style="left: 24.1331%; top: 70.9278%; width: 3.3544px; height: 3.3544px; --duration: 2.9798991980381153s; --opacity: 0.6502837692525852; animation-delay: 1.71136s;"></div><div class="star" style="left: 11.333%; top: 17.3219%; width: 2.71693px; height: 2.71693px; --duration: 3.871835274767936s; --opacity: 0.5154461278148033; animation-delay: 2.77191s;"></div><div class="star" style="left: 27.3257%; top: 47.9937%; width: 1.54318px; height: 1.54318px; --duration: 2.2990506002248687s; --opacity: 0.8530522718433913; animation-delay: 1.10806s;"></div><div class="star" style="left: 20.1431%; top: 44.515%; width: 3.23419px; height: 3.23419px; --duration: 3.0065940521820855s; --opacity: 0.7976223721939077; animation-delay: 2.86946s;"></div><div class="star" style="left: 23.0809%; top: 14.0577%; width: 1.80402px; height: 1.80402px; --duration: 3.0005266644385014s; --opacity: 0.6630049215320283; animation-delay: 0.765029s;"></div><div class="star" style="left: 23.8828%; top: 55.7358%; width: 1.0907px; height: 1.0907px; --duration: 3.6165705673343376s; --opacity: 0.530228461426657; animation-delay: 0.303793s;"></div><div class="star" style="left: 38.8268%; top: 6.64917%; width: 1.63203px; height: 1.63203px; --duration: 3.571606261832465s; --opacity: 0.7441622431804096; animation-delay: 1.62681s;"></div><div class="star" style="left: 3.42169%; top: 54.7968%; width: 2.62755px; height: 2.62755px; --duration: 3.605711057453827s; --opacity: 0.590898748407449; animation-delay: 0.00132695s;"></div><div class="star" style="left: 47.916%; top: 78.1592%; width: 2.21586px; height: 2.21586px; --duration: 2.40396302546396s; --opacity: 0.6638597049358921; animation-delay: 2.18029s;"></div><div class="star" style="left: 1.02671%; top: 75.3577%; width: 1.34381px; height: 1.34381px; --duration: 4.8126039629616155s; --opacity: 0.676885640342408; animation-delay: 0.620401s;"></div><div class="star" style="left: 21.9968%; top: 11.1568%; width: 3.18347px; height: 3.18347px; --duration: 4.023939824290052s; --opacity: 0.8234060227904685; animation-delay: 0.984297s;"></div><div class="star" style="left: 51.67%; top: 94.0636%; width: 3.67405px; height: 3.67405px; --duration: 3.8593583142671486s; --opacity: 0.6013179107782514; animation-delay: 0.9786s;"></div><div class="star" style="left: 35.4545%; top: 61.8429%; width: 3.08764px; height: 3.08764px; --duration: 2.4190318805294013s; --opacity: 0.9799866387294037; animation-delay: 1.96889s;"></div><div class="star" style="left: 90.8495%; top: 29.9248%; width: 3.37892px; height: 3.37892px; --duration: 2.138447600300909s; --opacity: 0.7375559042109544; animation-delay: 2.01443s;"></div><div class="star" style="left: 4.20579%; top: 61.5632%; width: 1.89877px; height: 1.89877px; --duration: 3.606308502111713s; --opacity: 0.6063854195159868; animation-delay: 1.26325s;"></div><div class="star" style="left: 52.1942%; top: 91.0553%; width: 2.78558px; height: 2.78558px; --duration: 2.274706064591037s; --opacity: 0.6452344179455902; animation-delay: 0.38773s;"></div><div class="star" style="left: 48.392%; top: 14.5605%; width: 1.219px; height: 1.219px; --duration: 2.997620027907822s; --opacity: 0.6123440245102098; animation-delay: 1.69324s;"></div><div class="star" style="left: 86.4541%; top: 23.5742%; width: 2.88665px; height: 2.88665px; --duration: 3.6547749524761266s; --opacity: 0.8647514464192072; animation-delay: 1.27877s;"></div><div class="star" style="left: 56.7788%; top: 99.4332%; width: 2.55545px; height: 2.55545px; --duration: 4.215778845078603s; --opacity: 0.6918184950306994; animation-delay: 0.10137s;"></div><div class="star" style="left: 60.1754%; top: 59.5523%; width: 3.78534px; height: 3.78534px; --duration: 2.440006128841377s; --opacity: 0.7072003952409353; animation-delay: 1.41096s;"></div><div class="star" style="left: 91.1647%; top: 51.3697%; width: 1.89294px; height: 1.89294px; --duration: 4.6569043816543525s; --opacity: 0.7871002583923725; animation-delay: 0.304819s;"></div><div class="star" style="left: 17.7122%; top: 87.5839%; width: 2.92554px; height: 2.92554px; --duration: 4.369885079145694s; --opacity: 0.599496897071855; animation-delay: 1.1938s;"></div><div class="star" style="left: 28.7331%; top: 31.8961%; width: 3.12687px; height: 3.12687px; --duration: 3.1289467790455037s; --opacity: 0.8428075901722384; animation-delay: 2.02892s;"></div><div class="star" style="left: 35.2104%; top: 66.2562%; width: 2.95682px; height: 2.95682px; --duration: 2.5938325002414984s; --opacity: 0.5601533989005987; animation-delay: 0.771618s;"></div><div class="star" style="left: 66.2453%; top: 1.84467%; width: 3.64381px; height: 3.64381px; --duration: 3.4915330298366696s; --opacity: 0.7539392181729673; animation-delay: 1.02022s;"></div><div class="star" style="left: 90.7835%; top: 76.3905%; width: 1.95727px; height: 1.95727px; --duration: 2.3061321210149277s; --opacity: 0.598364139516677; animation-delay: 2.74659s;"></div><div class="star" style="left: 22.5612%; top: 17.9865%; width: 2.27496px; height: 2.27496px; --duration: 3.57370597574001s; --opacity: 0.5962866004100346; animation-delay: 0.814643s;"></div><div class="star" style="left: 5.19582%; top: 66.4894%; width: 2.00494px; height: 2.00494px; --duration: 2.4670492953463072s; --opacity: 0.993288562712404; animation-delay: 2.34606s;"></div><div class="star" style="left: 21.0837%; top: 68.2935%; width: 2.95527px; height: 2.95527px; --duration: 2.1143020881822663s; --opacity: 0.7017130570299503; animation-delay: 0.911293s;"></div><div class="star" style="left: 48.0243%; top: 43.2019%; width: 2.26236px; height: 2.26236px; --duration: 3.19512602939364s; --opacity: 0.7753463725760601; animation-delay: 2.9422s;"></div><div class="star" style="left: 35.5047%; top: 13.0143%; width: 1.64625px; height: 1.64625px; --duration: 3.8183279317203853s; --opacity: 0.8651811687628748; animation-delay: 2.76189s;"></div><div class="star" style="left: 97.6005%; top: 69.373%; width: 2.73449px; height: 2.73449px; --duration: 2.2696503224865334s; --opacity: 0.9052861769444756; animation-delay: 1.16662s;"></div><div class="star" style="left: 53.4803%; top: 43.5582%; width: 1.10456px; height: 1.10456px; --duration: 4.855480993743278s; --opacity: 0.7795826383275501; animation-delay: 1.83033s;"></div><div class="star" style="left: 71.4053%; top: 57.9648%; width: 3.25601px; height: 3.25601px; --duration: 4.607689311726392s; --opacity: 0.6754059354346833; animation-delay: 2.85118s;"></div><div class="star" style="left: 74.4487%; top: 37.488%; width: 3.49254px; height: 3.49254px; --duration: 4.357437598201431s; --opacity: 0.7184230375874319; animation-delay: 2.3124s;"></div><div class="star" style="left: 87.3312%; top: 50.4%; width: 3.08536px; height: 3.08536px; --duration: 2.5036783990832703s; --opacity: 0.696355687105616; animation-delay: 2.17981s;"></div><div class="star" style="left: 4.55955%; top: 90.3547%; width: 1.4847px; height: 1.4847px; --duration: 3.1147161045986427s; --opacity: 0.6712329462981264; animation-delay: 0.807915s;"></div><div class="star" style="left: 59.9787%; top: 54.3114%; width: 3.77726px; height: 3.77726px; --duration: 3.0169639808912145s; --opacity: 0.8401416718580247; animation-delay: 0.0473629s;"></div><div class="star" style="left: 88.5128%; top: 18.7323%; width: 1.49366px; height: 1.49366px; --duration: 2.460068604669533s; --opacity: 0.5525055778931269; animation-delay: 0.0972301s;"></div><div class="star" style="left: 34.6438%; top: 81.3631%; width: 1.67626px; height: 1.67626px; --duration: 3.2060756704317313s; --opacity: 0.5941852934219989; animation-delay: 2.80998s;"></div><div class="star" style="left: 86.7169%; top: 46.6075%; width: 3.90374px; height: 3.90374px; --duration: 2.1531413985839847s; --opacity: 0.7669666680520241; animation-delay: 2.07448s;"></div><div class="star" style="left: 2.99769%; top: 71.845%; width: 3.47767px; height: 3.47767px; --duration: 2.621233003445023s; --opacity: 0.7344321574948256; animation-delay: 0.669818s;"></div><div class="star" style="left: 26.477%; top: 56.3604%; width: 3.84721px; height: 3.84721px; --duration: 3.351209218090575s; --opacity: 0.509830563546691; animation-delay: 1.86301s;"></div><div class="star" style="left: 78.0414%; top: 12.6541%; width: 3.56329px; height: 3.56329px; --duration: 4.5432697382959315s; --opacity: 0.9937894342978251; animation-delay: 0.85664s;"></div><div class="star" style="left: 26.6534%; top: 27.8787%; width: 3.30544px; height: 3.30544px; --duration: 2.540660851758341s; --opacity: 0.5573245984965927; animation-delay: 0.581778s;"></div><div class="star" style="left: 46.8368%; top: 96.1454%; width: 2.00266px; height: 2.00266px; --duration: 4.394082334428029s; --opacity: 0.7577361190470486; animation-delay: 0.721703s;"></div><div class="star" style="left: 60.9458%; top: 43.9175%; width: 3.02563px; height: 3.02563px; --duration: 4.829966105320297s; --opacity: 0.9435966686610954; animation-delay: 2.71022s;"></div><div class="star" style="left: 88.2897%; top: 39.9287%; width: 2.33381px; height: 2.33381px; --duration: 3.5851978627088483s; --opacity: 0.7197041415849521; animation-delay: 1.04681s;"></div><div class="star" style="left: 86.8926%; top: 73.9617%; width: 2.88158px; height: 2.88158px; --duration: 4.96556102599134s; --opacity: 0.6810436844656514; animation-delay: 1.62331s;"></div><div class="star" style="left: 61.3877%; top: 88.911%; width: 3.99924px; height: 3.99924px; --duration: 4.678530867438077s; --opacity: 0.6122697996694806; animation-delay: 2.6489s;"></div><div class="star" style="left: 70.4574%; top: 15.9584%; width: 3.73141px; height: 3.73141px; --duration: 4.534211885198804s; --opacity: 0.6367446275341733; animation-delay: 1.61508s;"></div><div class="star" style="left: 84.8104%; top: 66.7608%; width: 1.32171px; height: 1.32171px; --duration: 3.08524364497993s; --opacity: 0.5563882511423144; animation-delay: 2.29566s;"></div><div class="star" style="left: 76.7363%; top: 79.3116%; width: 1.85175px; height: 1.85175px; --duration: 2.060948920454331s; --opacity: 0.8733211152426354; animation-delay: 2.80453s;"></div><div class="star" style="left: 29.7079%; top: 45.4601%; width: 1.86339px; height: 1.86339px; --duration: 3.6975694548763096s; --opacity: 0.7670248897407677; animation-delay: 2.89937s;"></div><div class="star" style="left: 48.8186%; top: 17.4237%; width: 1.84147px; height: 1.84147px; --duration: 2.4845485940798553s; --opacity: 0.7880275067932907; animation-delay: 1.81164s;"></div><div class="star" style="left: 7.11442%; top: 69.5533%; width: 1.22453px; height: 1.22453px; --duration: 4.131547365419902s; --opacity: 0.7698858765694567; animation-delay: 2.37845s;"></div><div class="star" style="left: 97.2316%; top: 8.37786%; width: 1.01723px; height: 1.01723px; --duration: 4.8008027063970955s; --opacity: 0.9936811306430581; animation-delay: 0.202057s;"></div><div class="star" style="left: 77.1088%; top: 64.9043%; width: 2.137px; height: 2.137px; --duration: 3.5283034721179187s; --opacity: 0.8715489744725866; animation-delay: 2.8322s;"></div><div class="star" style="left: 45.7652%; top: 67.852%; width: 3.20651px; height: 3.20651px; --duration: 4.457140482438926s; --opacity: 0.9817788672583265; animation-delay: 1.79964s;"></div><div class="star" style="left: 81.9153%; top: 65.0768%; width: 3.37189px; height: 3.37189px; --duration: 2.158985807802011s; --opacity: 0.81832758338294; animation-delay: 0.676287s;"></div><div class="star" style="left: 90.7655%; top: 70.4642%; width: 3.59747px; height: 3.59747px; --duration: 4.106943745820354s; --opacity: 0.6371561028764945; animation-delay: 2.17632s;"></div><div class="star" style="left: 25.9732%; top: 11.7421%; width: 2.42537px; height: 2.42537px; --duration: 4.1054123817002s; --opacity: 0.9575898310284612; animation-delay: 1.15203s;"></div><div class="star" style="left: 16.4104%; top: 97.7549%; width: 3.67572px; height: 3.67572px; --duration: 3.5982577676692884s; --opacity: 0.8436682158710607; animation-delay: 1.64928s;"></div><div class="star" style="left: 83.3457%; top: 27.9519%; width: 2.87317px; height: 2.87317px; --duration: 4.423400981659357s; --opacity: 0.9801588493613802; animation-delay: 2.64615s;"></div><div class="star" style="left: 28.4839%; top: 24.0777%; width: 2.74864px; height: 2.74864px; --duration: 4.317459500377198s; --opacity: 0.804663421805488; animation-delay: 0.970315s;"></div><div class="star" style="left: 10.899%; top: 74.5775%; width: 3.64668px; height: 3.64668px; --duration: 4.157136054667612s; --opacity: 0.7974867341493348; animation-delay: 2.95167s;"></div><div class="star" style="left: 47.9771%; top: 10.8917%; width: 2.86551px; height: 2.86551px; --duration: 4.948653322140608s; --opacity: 0.9936907513540388; animation-delay: 2.12215s;"></div><div class="star" style="left: 12.7872%; top: 42.3759%; width: 3.52153px; height: 3.52153px; --duration: 2.7230976489618253s; --opacity: 0.6963146333421564; animation-delay: 1.92532s;"></div><div class="star" style="left: 54.9944%; top: 57.0412%; width: 1.30647px; height: 1.30647px; --duration: 2.497095788062142s; --opacity: 0.9067216068926236; animation-delay: 1.49244s;"></div><div class="star" style="left: 0.252064%; top: 57.1881%; width: 1.75169px; height: 1.75169px; --duration: 3.7420153968369627s; --opacity: 0.7521039947282911; animation-delay: 1.54374s;"></div><div class="star" style="left: 51.9509%; top: 74.3404%; width: 3.32981px; height: 3.32981px; --duration: 4.857776949852697s; --opacity: 0.958809953008257; animation-delay: 2.70751s;"></div><div class="star" style="left: 54.0071%; top: 61.4202%; width: 1.31172px; height: 1.31172px; --duration: 3.1877071521976923s; --opacity: 0.956063903226923; animation-delay: 2.42374s;"></div><div class="star" style="left: 46.2924%; top: 55.4773%; width: 2.09528px; height: 2.09528px; --duration: 3.9378813161038835s; --opacity: 0.7994919388295991; animation-delay: 1.79057s;"></div><div class="star" style="left: 53.4469%; top: 33.2289%; width: 2.6431px; height: 2.6431px; --duration: 4.841694768244709s; --opacity: 0.8617829580434924; animation-delay: 1.62172s;"></div><div class="star" style="left: 70.5336%; top: 5.17945%; width: 3.59167px; height: 3.59167px; --duration: 2.939784348466676s; --opacity: 0.54971026476644; animation-delay: 1.25713s;"></div><div class="star" style="left: 45.3306%; top: 88.4798%; width: 1.58692px; height: 1.58692px; --duration: 4.406302866836956s; --opacity: 0.6383689298740145; animation-delay: 2.6952s;"></div><div class="star" style="left: 79.0685%; top: 30.1145%; width: 3.20229px; height: 3.20229px; --duration: 4.110309575423962s; --opacity: 0.8198554209389959; animation-delay: 2.59979s;"></div><div class="star" style="left: 26.4864%; top: 2.11597%; width: 2.98077px; height: 2.98077px; --duration: 2.02468682755409s; --opacity: 0.9452821297515758; animation-delay: 1.76562s;"></div><div class="star" style="left: 96.9762%; top: 82.5439%; width: 2.80763px; height: 2.80763px; --duration: 2.279641188087469s; --opacity: 0.5341064700866831; animation-delay: 1.42775s;"></div><div class="star" style="left: 9.50323%; top: 63.9834%; width: 2.40637px; height: 2.40637px; --duration: 4.798774920536302s; --opacity: 0.8688000650202816; animation-delay: 0.366855s;"></div><div class="star" style="left: 58.5943%; top: 80.571%; width: 2.47081px; height: 2.47081px; --duration: 2.3763327228548015s; --opacity: 0.821849524435935; animation-delay: 2.39396s;"></div><div class="star" style="left: 49.0747%; top: 62.4674%; width: 1.26483px; height: 1.26483px; --duration: 2.983819377032517s; --opacity: 0.6221300361692307; animation-delay: 1.40106s;"></div><div class="star" style="left: 40.5538%; top: 93.577%; width: 2.11754px; height: 2.11754px; --duration: 4.276793544894513s; --opacity: 0.6475240939431557; animation-delay: 1.5013s;"></div><div class="star" style="left: 18.48%; top: 89.0442%; width: 2.8281px; height: 2.8281px; --duration: 2.3422286401139565s; --opacity: 0.9537878425634603; animation-delay: 0.818741s;"></div><div class="star" style="left: 37.5875%; top: 43.724%; width: 3.01406px; height: 3.01406px; --duration: 3.147115788184518s; --opacity: 0.866503955360703; animation-delay: 0.317955s;"></div><div class="star" style="left: 0.271483%; top: 16.7749%; width: 2.90185px; height: 2.90185px; --duration: 4.339474803714513s; --opacity: 0.6909310976876535; animation-delay: 1.97663s;"></div><div class="star" style="left: 18.9106%; top: 79.0884%; width: 2.82px; height: 2.82px; --duration: 4.08720880178741s; --opacity: 0.7663667906782663; animation-delay: 0.169735s;"></div><div class="star" style="left: 44.089%; top: 40.8938%; width: 2.29662px; height: 2.29662px; --duration: 4.944407118417802s; --opacity: 0.9806613676510234; animation-delay: 0.16665s;"></div><div class="star" style="left: 93.7035%; top: 76.2847%; width: 2.93075px; height: 2.93075px; --duration: 3.1197294570540235s; --opacity: 0.7534262372698802; animation-delay: 0.248659s;"></div><div class="star" style="left: 0.969785%; top: 88.0245%; width: 3.10197px; height: 3.10197px; --duration: 2.146503064584765s; --opacity: 0.9790664680421064; animation-delay: 2.34145s;"></div><div class="star" style="left: 96.6317%; top: 99.8683%; width: 1.86457px; height: 1.86457px; --duration: 2.154558781136307s; --opacity: 0.7847749733742178; animation-delay: 2.7239s;"></div><div class="star" style="left: 56.9121%; top: 83.9221%; width: 2.32228px; height: 2.32228px; --duration: 3.544527869187933s; --opacity: 0.5463301548145891; animation-delay: 2.4654s;"></div><div class="star" style="left: 0.456503%; top: 6.02721%; width: 2.77582px; height: 2.77582px; --duration: 4.367355157750868s; --opacity: 0.6658070612577707; animation-delay: 1.62778s;"></div><div class="star" style="left: 49.3181%; top: 24.4904%; width: 2.88077px; height: 2.88077px; --duration: 4.8847456415638035s; --opacity: 0.865686380900281; animation-delay: 0.903587s;"></div><div class="star" style="left: 69.1581%; top: 34.5174%; width: 3.50414px; height: 3.50414px; --duration: 4.858978578212904s; --opacity: 0.8485440359919707; animation-delay: 0.214789s;"></div><div class="star" style="left: 97.9487%; top: 95.7371%; width: 3.22262px; height: 3.22262px; --duration: 4.543325417158666s; --opacity: 0.7681004940743914; animation-delay: 0.805686s;"></div><div class="star" style="left: 3.75453%; top: 71.1924%; width: 1.49811px; height: 1.49811px; --duration: 3.257968898266149s; --opacity: 0.8525373031513843; animation-delay: 1.19843s;"></div><div class="star" style="left: 84.3603%; top: 78.2499%; width: 1.68045px; height: 1.68045px; --duration: 4.685085936729539s; --opacity: 0.6672129857955419; animation-delay: 0.428751s;"></div><div class="star" style="left: 73.9242%; top: 21.5397%; width: 1.03681px; height: 1.03681px; --duration: 3.317495845636622s; --opacity: 0.9002222650170273; animation-delay: 0.184511s;"></div><div class="star" style="left: 38.9288%; top: 87.7804%; width: 3.47813px; height: 3.47813px; --duration: 2.223683671008004s; --opacity: 0.9412684066493289; animation-delay: 0.521378s;"></div><div class="star" style="left: 86.789%; top: 62.1122%; width: 1.17207px; height: 1.17207px; --duration: 4.4805928561834385s; --opacity: 0.8041320984853036; animation-delay: 1.48702s;"></div><div class="star" style="left: 51.1168%; top: 74.0447%; width: 1.46987px; height: 1.46987px; --duration: 2.4484513162773816s; --opacity: 0.5297555813885209; animation-delay: 1.58527s;"></div><div class="star" style="left: 30.9685%; top: 68.9167%; width: 2.98958px; height: 2.98958px; --duration: 3.879440141326537s; --opacity: 0.5035332459055535; animation-delay: 1.20757s;"></div><div class="star" style="left: 33.668%; top: 3.17367%; width: 1.25403px; height: 1.25403px; --duration: 2.2893999966730085s; --opacity: 0.9752959646344808; animation-delay: 1.07259s;"></div><div class="star" style="left: 65.7141%; top: 2.43393%; width: 3.86532px; height: 3.86532px; --duration: 3.861893006220164s; --opacity: 0.9660312059020912; animation-delay: 1.41495s;"></div><div class="star" style="left: 84.9127%; top: 35.798%; width: 3.61322px; height: 3.61322px; --duration: 4.74635579670258s; --opacity: 0.8734830812579796; animation-delay: 0.374936s;"></div><div class="star" style="left: 6.09609%; top: 8.70306%; width: 1.58052px; height: 1.58052px; --duration: 4.100848402894089s; --opacity: 0.7050712681970446; animation-delay: 1.22373s;"></div><div class="star" style="left: 89.6616%; top: 90.7498%; width: 3.4999px; height: 3.4999px; --duration: 4.284576677794794s; --opacity: 0.7818233303939407; animation-delay: 2.56191s;"></div><div class="star" style="left: 51.762%; top: 23.5441%; width: 2.29714px; height: 2.29714px; --duration: 4.061733790000691s; --opacity: 0.7615501720474922; animation-delay: 2.07009s;"></div><div class="star" style="left: 4.34811%; top: 77.6892%; width: 2.46698px; height: 2.46698px; --duration: 4.321601412925249s; --opacity: 0.805969965591047; animation-delay: 0.157674s;"></div><div class="star" style="left: 13.0109%; top: 15.3868%; width: 2.94165px; height: 2.94165px; --duration: 2.4335245864493578s; --opacity: 0.5730507732153194; animation-delay: 1.15245s;"></div><div class="star" style="left: 46.0772%; top: 88.0751%; width: 3.73531px; height: 3.73531px; --duration: 4.763652028712961s; --opacity: 0.9952302605622471; animation-delay: 0.738843s;"></div><div class="star" style="left: 46.6499%; top: 88.7078%; width: 1.40361px; height: 1.40361px; --duration: 4.745096303781317s; --opacity: 0.6670102135573981; animation-delay: 1.58615s;"></div><div class="star" style="left: 93.3633%; top: 69.1657%; width: 1.69859px; height: 1.69859px; --duration: 2.07913344938522s; --opacity: 0.8925338951299839; animation-delay: 1.47833s;"></div><div class="star" style="left: 23.3025%; top: 65.0008%; width: 3.64527px; height: 3.64527px; --duration: 3.4661609754118485s; --opacity: 0.5529506505151749; animation-delay: 0.86732s;"></div><div class="star" style="left: 47.5177%; top: 50.4643%; width: 1.63582px; height: 1.63582px; --duration: 4.012439460259772s; --opacity: 0.7259805785152793; animation-delay: 0.832986s;"></div><div class="star" style="left: 19.7269%; top: 48.5233%; width: 3.34706px; height: 3.34706px; --duration: 2.7331760863329198s; --opacity: 0.7056350738268267; animation-delay: 1.99152s;"></div><div class="star" style="left: 98.1812%; top: 43.0974%; width: 2.53978px; height: 2.53978px; --duration: 4.3504983352203155s; --opacity: 0.5338293807195372; animation-delay: 2.13245s;"></div><div class="star" style="left: 94.8017%; top: 74.6887%; width: 3.72067px; height: 3.72067px; --duration: 4.496786369113677s; --opacity: 0.7664646269921536; animation-delay: 0.580216s;"></div><div class="star" style="left: 2.94912%; top: 33.8294%; width: 1.82195px; height: 1.82195px; --duration: 2.7807675150593014s; --opacity: 0.8865249030301589; animation-delay: 1.53441s;"></div><div class="star" style="left: 32.6376%; top: 12.0289%; width: 3.89774px; height: 3.89774px; --duration: 4.323397445713656s; --opacity: 0.5210793754466181; animation-delay: 2.45285s;"></div><div class="star" style="left: 92.2238%; top: 15.5337%; width: 2.44804px; height: 2.44804px; --duration: 4.106236681251245s; --opacity: 0.7963600827843558; animation-delay: 1.09704s;"></div><div class="star" style="left: 61.398%; top: 47.1349%; width: 1.69306px; height: 1.69306px; --duration: 3.7599427281405866s; --opacity: 0.5616976739371754; animation-delay: 2.0095s;"></div><div class="star" style="left: 13.9661%; top: 36.6063%; width: 1.01329px; height: 1.01329px; --duration: 2.9755256099897913s; --opacity: 0.5249923269289549; animation-delay: 0.0853224s;"></div><div class="star" style="left: 51.4788%; top: 66.6147%; width: 3.82361px; height: 3.82361px; --duration: 2.855640056028937s; --opacity: 0.9929718197839283; animation-delay: 2.91996s;"></div><div class="star" style="left: 37.1052%; top: 77.9763%; width: 2.30298px; height: 2.30298px; --duration: 3.8309412897121895s; --opacity: 0.9898459449761814; animation-delay: 2.69929s;"></div><div class="star" style="left: 67.4125%; top: 51.7881%; width: 3.90635px; height: 3.90635px; --duration: 4.501962286342334s; --opacity: 0.9764671359538164; animation-delay: 1.81817s;"></div><div class="star" style="left: 12.1203%; top: 27.2707%; width: 2.44345px; height: 2.44345px; --duration: 2.6924859086122206s; --opacity: 0.997668758238061; animation-delay: 2.79227s;"></div><div class="star" style="left: 99.2676%; top: 4.29457%; width: 3.97141px; height: 3.97141px; --duration: 3.520950714759085s; --opacity: 0.6839822032421695; animation-delay: 0.596191s;"></div><div class="star" style="left: 40.3322%; top: 99.7443%; width: 1.80879px; height: 1.80879px; --duration: 4.386020010562185s; --opacity: 0.5535640688812342; animation-delay: 1.76091s;"></div><div class="star" style="left: 83.9232%; top: 37.5269%; width: 1.31765px; height: 1.31765px; --duration: 4.058906223872979s; --opacity: 0.8382919670238465; animation-delay: 2.10461s;"></div><div class="star" style="left: 32.3158%; top: 96.512%; width: 3.46962px; height: 3.46962px; --duration: 4.063790484123867s; --opacity: 0.5908092444590524; animation-delay: 2.00143s;"></div><div class="star" style="left: 37.4913%; top: 61.5726%; width: 1.01428px; height: 1.01428px; --duration: 4.180685849727465s; --opacity: 0.7670689634666277; animation-delay: 0.65675s;"></div><div class="star" style="left: 44.4401%; top: 81.7872%; width: 3.45291px; height: 3.45291px; --duration: 3.34970812209761s; --opacity: 0.5011669173211404; animation-delay: 2.0883s;"></div><div class="star" style="left: 76.3002%; top: 13.1519%; width: 2.76519px; height: 2.76519px; --duration: 3.4458233042347s; --opacity: 0.7258362301253845; animation-delay: 0.758781s;"></div><div class="star" style="left: 25.7143%; top: 57.2249%; width: 1.00764px; height: 1.00764px; --duration: 2.7562249354633s; --opacity: 0.9714471584867272; animation-delay: 1.59495s;"></div><div class="star" style="left: 2.36828%; top: 23.9048%; width: 3.0505px; height: 3.0505px; --duration: 2.343454431492793s; --opacity: 0.5829188383930386; animation-delay: 0.38416s;"></div><div class="star" style="left: 38.9834%; top: 72.1357%; width: 2.82568px; height: 2.82568px; --duration: 2.994629785991614s; --opacity: 0.6450375071895793; animation-delay: 1.53354s;"></div><div class="star" style="left: 23.4599%; top: 50.3815%; width: 2.86044px; height: 2.86044px; --duration: 3.4731605202712097s; --opacity: 0.8500041466322925; animation-delay: 2.73938s;"></div><div class="star" style="left: 28.0494%; top: 72.2169%; width: 1.79818px; height: 1.79818px; --duration: 2.127651154429917s; --opacity: 0.9057589156951733; animation-delay: 2.84511s;"></div><div class="star" style="left: 7.42627%; top: 27.3378%; width: 1.81372px; height: 1.81372px; --duration: 2.837432224291714s; --opacity: 0.5085651270086281; animation-delay: 2.58216s;"></div><div class="star" style="left: 19.0366%; top: 25.0545%; width: 1.57982px; height: 1.57982px; --duration: 2.5091352192052647s; --opacity: 0.8611029182152934; animation-delay: 2.24782s;"></div><div class="star" style="left: 88.6739%; top: 74.846%; width: 1.51837px; height: 1.51837px; --duration: 3.628282224592732s; --opacity: 0.8345730163647919; animation-delay: 1.77406s;"></div><div class="star" style="left: 65.6999%; top: 52.8878%; width: 3.21325px; height: 3.21325px; --duration: 2.468537552998311s; --opacity: 0.5044847337506752; animation-delay: 2.12835s;"></div><div class="star" style="left: 69.1337%; top: 13.5722%; width: 3.86047px; height: 3.86047px; --duration: 2.644891585492859s; --opacity: 0.8097390281999008; animation-delay: 0.339821s;"></div><div class="star" style="left: 38.2057%; top: 94.9866%; width: 1.02785px; height: 1.02785px; --duration: 4.001593253500475s; --opacity: 0.9291179634681379; animation-delay: 2.68792s;"></div><div class="star" style="left: 60.4486%; top: 5.30775%; width: 3.88832px; height: 3.88832px; --duration: 2.259648477362547s; --opacity: 0.8307944777354022; animation-delay: 1.77949s;"></div><div class="star" style="left: 15.5619%; top: 36%; width: 3.22645px; height: 3.22645px; --duration: 2.609738598289852s; --opacity: 0.6794508458926524; animation-delay: 0.665449s;"></div><div class="star" style="left: 95.6906%; top: 32.5278%; width: 1.50401px; height: 1.50401px; --duration: 4.191479053501586s; --opacity: 0.8885476754662245; animation-delay: 1.62938s;"></div><div class="star" style="left: 98.9253%; top: 87.6972%; width: 2.28205px; height: 2.28205px; --duration: 4.891071415253151s; --opacity: 0.7589386112904832; animation-delay: 1.11721s;"></div><div class="star" style="left: 99.3427%; top: 50.979%; width: 2.05944px; height: 2.05944px; --duration: 3.867121893139405s; --opacity: 0.754598751970964; animation-delay: 1.65423s;"></div><div class="star" style="left: 0.426446%; top: 30.0736%; width: 3.81047px; height: 3.81047px; --duration: 3.165755713823404s; --opacity: 0.5085651687583961; animation-delay: 0.1048s;"></div><div class="star" style="left: 39.4245%; top: 27.1168%; width: 2.38541px; height: 2.38541px; --duration: 2.7427955954744068s; --opacity: 0.8023994969354351; animation-delay: 2.59987s;"></div><div class="star" style="left: 90.6945%; top: 54.5479%; width: 2.92805px; height: 2.92805px; --duration: 3.4386741031885704s; --opacity: 0.6670456824852499; animation-delay: 1.48941s;"></div><div class="star" style="left: 41.6606%; top: 84.7904%; width: 1.77545px; height: 1.77545px; --duration: 4.357290550784143s; --opacity: 0.7152017315795398; animation-delay: 0.612593s;"></div><div class="star" style="left: 69.396%; top: 80.6671%; width: 3.62694px; height: 3.62694px; --duration: 3.3950964283065366s; --opacity: 0.5709281011245702; animation-delay: 2.4275s;"></div><div class="star" style="left: 15.0943%; top: 47.3755%; width: 1.95283px; height: 1.95283px; --duration: 2.120003532150226s; --opacity: 0.6938100034132804; animation-delay: 0.513807s;"></div><div class="star" style="left: 97.6559%; top: 91.9356%; width: 3.07654px; height: 3.07654px; --duration: 4.5233704082868345s; --opacity: 0.7603583407437964; animation-delay: 1.92327s;"></div><div class="star" style="left: 56.4231%; top: 41.7797%; width: 1.35881px; height: 1.35881px; --duration: 4.695613997555315s; --opacity: 0.5770243033834827; animation-delay: 2.1611s;"></div><div class="star" style="left: 56.2354%; top: 72.7916%; width: 3.09376px; height: 3.09376px; --duration: 4.1465353052361715s; --opacity: 0.5391157868671177; animation-delay: 2.77883s;"></div><div class="star" style="left: 60.9752%; top: 78.1955%; width: 2.45119px; height: 2.45119px; --duration: 4.118667600599594s; --opacity: 0.6763735493527656; animation-delay: 2.22859s;"></div><div class="star" style="left: 55.6281%; top: 61.6845%; width: 1.69968px; height: 1.69968px; --duration: 4.776394361686576s; --opacity: 0.6798882287367274; animation-delay: 2.30325s;"></div><div class="star" style="left: 12.7954%; top: 39.6885%; width: 1.58997px; height: 1.58997px; --duration: 4.525414249031019s; --opacity: 0.714286582181341; animation-delay: 1.95069s;"></div><div class="star" style="left: 7.22382%; top: 51.5978%; width: 1.06113px; height: 1.06113px; --duration: 3.8433713407592505s; --opacity: 0.5025006144309425; animation-delay: 0.794773s;"></div><div class="star" style="left: 35.8022%; top: 29.9517%; width: 1.76723px; height: 1.76723px; --duration: 3.8681731750797614s; --opacity: 0.6965360028680183; animation-delay: 2.38841s;"></div><div class="star" style="left: 92.246%; top: 49.7854%; width: 1.30967px; height: 1.30967px; --duration: 2.872036360353815s; --opacity: 0.8474184577175103; animation-delay: 0.258675s;"></div><div class="star" style="left: 36.2992%; top: 33.9894%; width: 2.7845px; height: 2.7845px; --duration: 4.943881132716404s; --opacity: 0.7213736813043148; animation-delay: 0.466182s;"></div><div class="star" style="left: 37.0917%; top: 80.3648%; width: 1.52016px; height: 1.52016px; --duration: 4.197364107380698s; --opacity: 0.8177819297335853; animation-delay: 1.77332s;"></div><div class="star" style="left: 98.4755%; top: 91.8634%; width: 3.2905px; height: 3.2905px; --duration: 3.0592527938938354s; --opacity: 0.7668056474320748; animation-delay: 2.07807s;"></div><div class="star" style="left: 30.1187%; top: 19.544%; width: 1.88619px; height: 1.88619px; --duration: 2.147218661546863s; --opacity: 0.5982152054855205; animation-delay: 0.973523s;"></div><div class="star" style="left: 43.7088%; top: 23.2754%; width: 2.11654px; height: 2.11654px; --duration: 3.9422120424374762s; --opacity: 0.515868768544205; animation-delay: 0.471152s;"></div><div class="star" style="left: 96.5397%; top: 33.4069%; width: 2.02784px; height: 2.02784px; --duration: 4.811478214886985s; --opacity: 0.8114804384065888; animation-delay: 1.70975s;"></div><div class="star" style="left: 11.4698%; top: 33.0838%; width: 3.91794px; height: 3.91794px; --duration: 4.174764714358596s; --opacity: 0.5687650185137988; animation-delay: 2.68176s;"></div><div class="star" style="left: 54.3989%; top: 95.4116%; width: 3.66303px; height: 3.66303px; --duration: 4.198997240760271s; --opacity: 0.8169705154988184; animation-delay: 0.26246s;"></div><div class="star" style="left: 12.2082%; top: 41.6189%; width: 3.47965px; height: 3.47965px; --duration: 2.299878903553116s; --opacity: 0.9927186280913974; animation-delay: 1.47733s;"></div><div class="star" style="left: 84.0179%; top: 3.84418%; width: 3.67735px; height: 3.67735px; --duration: 3.967841953088688s; --opacity: 0.9171595094075731; animation-delay: 2.79393s;"></div><div class="star" style="left: 65.461%; top: 29.0387%; width: 3.55606px; height: 3.55606px; --duration: 2.795037983241797s; --opacity: 0.7837161031987323; animation-delay: 2.80356s;"></div><div class="star" style="left: 84.2391%; top: 97.7502%; width: 3.89464px; height: 3.89464px; --duration: 2.4846444919541373s; --opacity: 0.5165981552807895; animation-delay: 0.182155s;"></div><div class="star" style="left: 10.5423%; top: 78.7279%; width: 1.28805px; height: 1.28805px; --duration: 4.86532542967222s; --opacity: 0.9920498654278729; animation-delay: 0.908975s;"></div><div class="star" style="left: 7.48843%; top: 75.9911%; width: 3.65952px; height: 3.65952px; --duration: 2.4774968509599327s; --opacity: 0.7758998814014191; animation-delay: 2.16156s;"></div><div class="star" style="left: 10.4711%; top: 95.5027%; width: 1.40613px; height: 1.40613px; --duration: 3.144820344853745s; --opacity: 0.647651317196031; animation-delay: 2.31473s;"></div><div class="star" style="left: 80.551%; top: 1.09202%; width: 3.94127px; height: 3.94127px; --duration: 4.929321289360223s; --opacity: 0.6311988690126863; animation-delay: 2.03834s;"></div><div class="star" style="left: 49.6084%; top: 4.48822%; width: 2.45249px; height: 2.45249px; --duration: 2.8551894754556866s; --opacity: 0.7900602092494832; animation-delay: 0.0469638s;"></div><div class="star" style="left: 59.2467%; top: 83.5355%; width: 1.09932px; height: 1.09932px; --duration: 4.449806467457602s; --opacity: 0.5231759107650087; animation-delay: 2.7074s;"></div><div class="star" style="left: 45.2496%; top: 5.93043%; width: 1.57381px; height: 1.57381px; --duration: 3.0521359257404916s; --opacity: 0.8586932136045227; animation-delay: 2.64791s;"></div><div class="star" style="left: 24.9127%; top: 67.0217%; width: 3.03803px; height: 3.03803px; --duration: 3.1641393737104337s; --opacity: 0.7675823023152208; animation-delay: 0.107527s;"></div><div class="star" style="left: 40.9255%; top: 68.8429%; width: 2.45742px; height: 2.45742px; --duration: 3.4102040623394014s; --opacity: 0.9736303150055365; animation-delay: 1.98946s;"></div><div class="star" style="left: 13.1273%; top: 40.244%; width: 3.73745px; height: 3.73745px; --duration: 3.091045057676507s; --opacity: 0.7848755192040184; animation-delay: 2.84587s;"></div><div class="star" style="left: 18.1057%; top: 30.8064%; width: 2.24578px; height: 2.24578px; --duration: 4.356635928053343s; --opacity: 0.8698413450205321; animation-delay: 1.38726s;"></div><div class="star" style="left: 77.9013%; top: 25.5157%; width: 3.02577px; height: 3.02577px; --duration: 3.7067603701461174s; --opacity: 0.8888794710402576; animation-delay: 2.52581s;"></div><div class="star" style="left: 47.4076%; top: 11.6645%; width: 1.50281px; height: 1.50281px; --duration: 4.524773623730212s; --opacity: 0.953632280965029; animation-delay: 1.79695s;"></div><div class="star" style="left: 67.5%; top: 8.95057%; width: 1.18563px; height: 1.18563px; --duration: 2.5899109781892995s; --opacity: 0.6345135486762239; animation-delay: 2.03389s;"></div><div class="star" style="left: 86.8133%; top: 27.0158%; width: 2.35279px; height: 2.35279px; --duration: 4.02629714277688s; --opacity: 0.6975441082221707; animation-delay: 0.127423s;"></div><div class="star" style="left: 23.7249%; top: 83.4199%; width: 3.93278px; height: 3.93278px; --duration: 3.515712956489051s; --opacity: 0.6791621498783843; animation-delay: 2.37625s;"></div><div class="star" style="left: 1.84333%; top: 98.3291%; width: 2.31289px; height: 2.31289px; --duration: 3.7477095572129877s; --opacity: 0.6874685946678565; animation-delay: 2.88507s;"></div><div class="star" style="left: 91.2668%; top: 2.27936%; width: 2.2482px; height: 2.2482px; --duration: 3.911781205705994s; --opacity: 0.7585451719934364; animation-delay: 1.86101s;"></div></div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-animation">
+            <div class="loading-ring"></div>
+            <div class="loading-ring"></div>
+            <div class="loading-ring"></div>
+            <div class="loading-center">☉</div>
+        </div>
+        <div class="loading-text">Mapeando as Estrelas...</div>
+        <div class="loading-subtext" id="loadingSubtext">Calculando posições planetárias</div>
+    </div>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <svg class="zodiac-wheel" viewBox="0 0 200 200">
+                <defs>
+                    <lineargradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#D4AF37"></stop>
+                        <stop offset="100%" style="stop-color:#8B7355"></stop>
+                    </lineargradient>
+                </defs>
+                <circle cx="100" cy="100" r="95" fill="none" stroke="url(#goldGrad)" stroke-width="2"></circle>
+                <circle cx="100" cy="100" r="75" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.5"></circle>
+                <circle cx="100" cy="100" r="55" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.3"></circle>
+                <g fill="#D4AF37" font-size="14" font-family="serif" text-anchor="middle">
+                    <text x="100" y="20">♈</text>
+                    <text x="143" y="32">♉</text>
+                    <text x="175" y="65">♊</text>
+                    <text x="185" y="105">♋</text>
+                    <text x="175" y="145">♌</text>
+                    <text x="143" y="178">♍</text>
+                    <text x="100" y="190">♎</text>
+                    <text x="57" y="178">♏</text>
+                    <text x="25" y="145">♐</text>
+                    <text x="15" y="105">♑</text>
+                    <text x="25" y="65">♒</text>
+                    <text x="57" y="32">♓</text>
+                </g>
+                <circle cx="100" cy="100" r="15" fill="url(#goldGrad)" opacity="0.8"></circle>
+                <circle cx="100" cy="100" r="8" fill="#F4E4BC"></circle>
+            </svg>
+
+            <h1 class="headline">Mapa Astral Completo</h1>
+            <p class="subheadline">
+                As estrelas guardam os segredos da sua alma. Insira seus dados e revele a sabedoria milenar escrita no céu no momento do seu nascimento.
+            </p>
+            <div class="cta-arrow" onclick="document.getElementById(&#39;formSection&#39;).scrollIntoView({behavior: &#39;smooth&#39;})">
+                ↓
+            </div>
+        </section>
+
+        <!-- Form Section -->
+        <section class="form-section" id="formSection">
+            <div class="form-container">
+                <h2 class="form-title">Seus Dados de Nascimento</h2>
+                <p class="form-subtitle">As estrelas precisam de precisão para revelar sua verdade</p>
+
+                <form id="birthDataForm">
+                    <div class="form-group">
+                        <label for="name">Seu Nome</label>
+                        <input type="text" id="name" name="name" placeholder="Como deseja ser chamado(a)?" required="">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="birthDate">Data de Nascimento</label>
+                        <input type="date" id="birthDate" name="birthDate" required="">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="birthTime">Horário de Nascimento</label>
+                            <input type="time" id="birthTime" name="birthTime" required="">
+                        </div>
+                        <div class="form-group">
+                            <label for="birthCity">Cidade de Nascimento</label>
+                            <input type="text" id="birthCity" name="birthCity" placeholder="Ex: São Paulo" required="">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        ✧ Gerar Meu Mapa Astral ✧
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ================== -->
+        <!-- RESULT SECTION -->
+        <!-- ================== -->
+        <section class="result-section" id="resultSection">
+            
+            <!-- Header -->
+            <div class="result-header">
+                <div class="result-greeting">✧ Seu Mapa Celestial ✧</div>
+                <h1 class="result-title" id="resultTitle">Mapa Astral de <span id="userName"></span></h1>
+                <div class="birth-info" id="birthInfo"></div>
+            </div>
+
+            <!-- Natal Chart Visual -->
+            <section class="chart-section">
+                <h2 class="section-title">Seu Mapa Natal</h2>
+                <div class="chart-container">
+                    <svg class="natal-chart" viewBox="0 0 400 400" id="natalChart"></svg>
+                </div>
+                <div class="chart-legend">
+                    <div class="legend-item">
+                        <div class="legend-dot" style="background: #D4AF37;"></div>
+                        <span>Sol</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-dot" style="background: #C0C0C0;"></div>
+                        <span>Lua</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-dot" style="background: #ff6b9d;"></div>
+                        <span>Ascendente</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Big Three -->
+            <section class="big-three-section">
+                <h2 class="section-title">O Grande Trio</h2>
+                <div class="big-three-grid" id="bigThreeGrid"></div>
+            </section>
+
+            <!-- Sun Sign Detailed -->
+            <div id="sunSection"></div>
+
+            <!-- Moon Sign Detailed -->
+            <div id="moonSection"></div>
+
+            <!-- Ascendant Detailed -->
+            <div id="ascendantSection"></div>
+
+            <!-- All Planets -->
+            <section class="planets-section">
+                <h2 class="section-title">Posições Planetárias</h2>
+                <div class="planets-grid" id="planetsGrid"></div>
+            </section>
+
+            <!-- 12 Houses -->
+            <section class="houses-section">
+                <h2 class="section-title">As 12 Casas Astrológicas</h2>
+                <p class="houses-intro">
+                    As casas representam diferentes áreas da sua vida. A posição de cada signo nas casas revela como você experiencia amor, trabalho, família, espiritualidade e muito mais.
+                </p>
+                <div class="houses-grid" id="housesGrid"></div>
+            </section>
+
+            <!-- Elements -->
+            <section class="elements-section">
+                <h2 class="section-title">Distribuição dos Elementos</h2>
+                <div class="elements-grid" id="elementsGrid"></div>
+                <div class="element-analysis" id="elementAnalysis"></div>
+            </section>
+
+            <!-- Modalities -->
+            <section class="modalities-section">
+                <h2 class="section-title">Modalidades</h2>
+                <div class="modalities-grid" id="modalitiesGrid"></div>
+            </section>
+
+            <!-- Planetary Aspects -->
+            <section class="aspects-section">
+                <h2 class="section-title">Aspectos Planetários</h2>
+                <div class="aspects-grid" id="aspectsGrid"></div>
+            </section>
+
+            <!-- Life Areas -->
+            <section class="life-areas-section">
+                <h2 class="section-title">Áreas da Vida</h2>
+                <div id="lifeAreasContent"></div>
+            </section>
+
+            <!-- Current Transits -->
+            <section class="transits-section">
+                <h2 class="section-title">Trânsitos Atuais</h2>
+                <p class="transits-intro">
+                    Os planetas em movimento criam aspectos com seu mapa natal, ativando diferentes áreas da sua vida. Veja as principais influências para os próximos meses.
+                </p>
+                <div id="transitsContent"></div>
+            </section>
+
+            <!-- Strengths & Challenges -->
+            <section class="strengths-challenges-section">
+                <h2 class="section-title">Forças &amp; Desafios</h2>
+                <div class="sc-grid" id="scGrid"></div>
+            </section>
+
+            <!-- Final Message -->
+            <div class="final-message">
+                <h3>✧ Sua Jornada Estelar ✧</h3>
+                <p>
+                    Este mapa é um retrato do céu no momento exato do seu nascimento — uma impressão digital cósmica que pertence somente a você. Ele não define seu destino, mas ilumina o caminho. Use-o como bússola para navegar os desafios e abraçar os dons que o universo lhe concedeu. As estrelas inclinam, mas não obrigam. O poder de escolha sempre será seu.
+                </p>
+                <div class="final-symbol">☉☽★</div>
+            </div>
+
+            <footer>
+                <p>© 2024 Mapa Astral Completo | As estrelas guiam, você decide.</p>
+            </footer>
+        </section>
+    </div>
+
+    <script>
+        // ==========================================
+        // DATA & CONFIGURATIONS
+        // ==========================================
+
+        const zodiacSigns = [
+            { name: 'Áries', symbol: '♈', element: 'Fogo', modality: 'Cardinal', ruler: 'Marte', dates: [321, 419] },
+            { name: 'Touro', symbol: '♉', element: 'Terra', modality: 'Fixo', ruler: 'Vênus', dates: [420, 520] },
+            { name: 'Gêmeos', symbol: '♊', element: 'Ar', modality: 'Mutável', ruler: 'Mercúrio', dates: [521, 620] },
+            { name: 'Câncer', symbol: '♋', element: 'Água', modality: 'Cardinal', ruler: 'Lua', dates: [621, 722] },
+            { name: 'Leão', symbol: '♌', element: 'Fogo', modality: 'Fixo', ruler: 'Sol', dates: [723, 822] },
+            { name: 'Virgem', symbol: '♍', element: 'Terra', modality: 'Mutável', ruler: 'Mercúrio', dates: [823, 922] },
+            { name: 'Libra', symbol: '♎', element: 'Ar', modality: 'Cardinal', ruler: 'Vênus', dates: [923, 1022] },
+            { name: 'Escorpião', symbol: '♏', element: 'Água', modality: 'Fixo', ruler: 'Plutão', dates: [1023, 1121] },
+            { name: 'Sagitário', symbol: '♐', element: 'Fogo', modality: 'Mutável', ruler: 'Júpiter', dates: [1122, 1221] },
+            { name: 'Capricórnio', symbol: '♑', element: 'Terra', modality: 'Cardinal', ruler: 'Saturno', dates: [1222, 119] },
+            { name: 'Aquário', symbol: '♒', element: 'Ar', modality: 'Fixo', ruler: 'Urano', dates: [120, 218] },
+            { name: 'Peixes', symbol: '♓', element: 'Água', modality: 'Mutável', ruler: 'Netuno', dates: [219, 320] }
+        ];
+
+        const sunDescriptions = {
+            'Áries': {
+                short: 'O Pioneiro Corajoso',
+                full: `Você carrega a energia do primeiro signo do zodíaco — a força primordial de quem abre caminhos onde não existiam. Áries é o arquétipo do guerreiro espiritual, daquele que não espera permissão para começar.
+
+Sua essência solar em Áries lhe confere uma vitalidade extraordinária. Você é movido por impulsos autênticos e tem a rara capacidade de agir enquanto outros ainda planejam. Essa energia iniciadora é seu maior dom, mas também sua maior responsabilidade.
+
+A coragem ariana não é ausência de medo, mas a decisão de avançar apesar dele. Você nasceu para liderar, não por ego, mas porque sua alma reconhece que alguém precisa dar o primeiro passo. E esse alguém é você.`,
+                traits: ['Coragem inabalável', 'Iniciativa natural', 'Honestidade direta', 'Energia competitiva', 'Espírito pioneiro'],
+                shadow: 'Sua sombra ariana pode se manifestar como impaciência, impulsividade destrutiva ou uma tendência a abandonar projetos quando a fase inicial de excitação passa. O desafio é aprender a sustentar o fogo sem se queimar.',
+                lifeLesson: 'Sua lição de vida é canalizar sua energia guerreira para batalhas que realmente importam, aprendendo que verdadeira força inclui a sabedoria de saber quando recuar.'
+            },
+            'Touro': {
+                short: 'O Construtor Sensorial',
+                full: `Você é guardião da Terra, aquele que transforma o abstrato em tangível. Touro representa a materialização dos sonhos, a paciência que move montanhas e a sabedoria de apreciar cada momento presente.
+
+Sua essência solar em Touro lhe confere uma conexão profunda com o mundo físico. Você entende que a espiritualidade não está separada da matéria — ela se manifesta através dela. Seu toque tem o poder de criar beleza e conforto.
+
+A persistência taurina é lendária. Onde outros desistem, você continua. Não por teimosia vazia, mas porque você reconhece o valor do que está construindo. Você sabe que as coisas mais valiosas levam tempo.`,
+                traits: ['Persistência admirável', 'Sensualidade refinada', 'Lealdade profunda', 'Senso estético apurado', 'Estabilidade emocional'],
+                shadow: 'Sua sombra taurina pode se manifestar como possessividade, resistência excessiva à mudança ou materialismo. O apego ao conforto pode se tornar uma prisão dourada.',
+                lifeLesson: 'Sua lição é aprender que a verdadeira segurança vem de dentro, e que às vezes é preciso soltar para receber algo maior.'
+            },
+            'Gêmeos': {
+                short: 'O Mensageiro Cósmico',
+                full: `Você é o eterno estudante do zodíaco, aquele cuja mente dança entre ideias como borboletas entre flores. Gêmeos representa a ponte entre mundos, a comunicação que conecta corações e mentes.
+
+Sua essência solar em Gêmeos lhe confere uma curiosidade insaciável. Você coleciona informações, histórias e perspectivas como outros colecionam tesouros. Para você, uma boa conversa vale mais que ouro.
+
+A versatilidade geminiana é seu superpoder. Você se adapta, aprende e se reinventa com uma facilidade que deixa outros admirados. Sua mente é um caleidoscópio que encontra conexões onde outros veem apenas fragmentos.`,
+                traits: ['Inteligência versátil', 'Comunicação eloquente', 'Adaptabilidade', 'Curiosidade infinita', 'Juventude perpétua'],
+                shadow: 'Sua sombra geminiana pode se manifestar como superficialidade, inconsistência ou uma tendência a racionalizar emoções em vez de senti-las. A dualidade pode se tornar duplicidade.',
+                lifeLesson: 'Sua lição é aprender a ir fundo, a sustentar compromissos e descobrir que às vezes o silêncio comunica mais que mil palavras.'
+            },
+            'Câncer': {
+                short: 'O Guardião do Coração',
+                full: `Você é o útero cósmico, aquele que nutre, protege e cria espaços sagrados de pertencimento. Câncer representa a memória emocional da humanidade, a casa que carregamos dentro de nós.
+
+Sua essência solar em Câncer lhe confere uma sensibilidade que é tanto dom quanto responsabilidade. Você sente as correntes emocionais que outros ignoram, e sua intuição é um radar afinado para as necessidades alheias.
+
+A força canceriana é frequentemente subestimada. Sob a aparente suavidade existe uma determinação feroz de proteger o que você ama. Como a água, você pode ser suave ou devastador, dependendo do que a situação exige.`,
+                traits: ['Intuição profunda', 'Capacidade de nutrir', 'Memória emocional', 'Proteção maternal/paternal', 'Conexão ancestral'],
+                shadow: 'Sua sombra canceriana pode se manifestar como apego excessivo ao passado, manipulação emocional ou tendência a se fechar em sua concha quando se sente ameaçado.',
+                lifeLesson: 'Sua lição é aprender que você pode cuidar dos outros sem se perder neles, e que vulnerabilidade é força, não fraqueza.'
+            },
+            'Leão': {
+                short: 'O Soberano Radiante',
+                full: `Você é o Sol encarnado, aquele cuja luz ilumina e aquece todos ao redor. Leão representa a expressão autêntica do ser, a coragem de ocupar espaço e o dom de fazer outros brilharem.
+
+Sua essência solar em Leão está duplamente potencializada — o Sol rege seu signo, então você experimenta sua energia solar em sua forma mais pura. Você nasceu para ser visto, não por vaidade, mas porque sua luz é necessária no mundo.
+
+A generosidade leonina é legendária. Você dá de coração aberto — seu tempo, sua energia, seu amor. Quando você entra em uma sala, algo muda. Existe uma dignidade natural em você que inspira respeito e admiração.`,
+                traits: ['Carisma magnético', 'Generosidade real', 'Criatividade vibrante', 'Lealdade nobre', 'Presença majestosa'],
+                shadow: 'Sua sombra leonina pode se manifestar como orgulho ferido que se torna tirania, necessidade constante de validação ou drama excessivo para manter o centro das atenções.',
+                lifeLesson: 'Sua lição é aprender que verdadeira realeza não precisa de súditos — ela se manifesta na humildade de servir e na coragem de brilhar mesmo quando ninguém está olhando.'
+            },
+            'Virgem': {
+                short: 'O Alquimista do Cotidiano',
+                full: `Você é o refinador do zodíaco, aquele que transforma o ordinário em extraordinário através da atenção aos detalhes. Virgem representa a busca pela perfeição a serviço do amor.
+
+Sua essência solar em Virgem lhe confere uma mente analítica capaz de dissecar qualquer problema em suas partes componentes. Você vê padrões onde outros veem caos, e encontra soluções onde outros só encontram obstáculos.
+
+A dedicação virginiana é silenciosa mas transformadora. Você melhora tudo que toca — não por crítica, mas por cuidado genuíno. Seu amor se expressa em atos de serviço, em fazer a vida funcionar melhor para aqueles que você ama.`,
+                traits: ['Precisão analítica', 'Dedicação ao serviço', 'Humildade genuína', 'Discernimento refinado', 'Cura através do cuidado'],
+                shadow: 'Sua sombra virginiana pode se manifestar como autocrítica paralisante, perfeccionismo que nunca se satisfaz ou tendência a se perder em detalhes enquanto ignora o todo.',
+                lifeLesson: 'Sua lição é aprender que você é digno de amor não por ser perfeito, mas simplesmente por ser quem você é. A imperfeição é parte da beleza.'
+            },
+            'Libra': {
+                short: 'O Diplomata Celestial',
+                full: `Você é o artista do equilíbrio, aquele que busca harmonia em um mundo de extremos. Libra representa a justiça que nasce do amor, a beleza que cura e a arte de criar pontes entre opostos.
+
+Sua essência solar em Libra lhe confere um senso estético refinado que vai além da superfície. Você busca beleza porque reconhece nela uma manifestação do divino. Para você, criar harmonia é um ato sagrado.
+
+A diplomacia libriana não é fraqueza — é sofisticação. Você consegue ver todos os lados de uma questão, o que às vezes pode parecer indecisão, mas na verdade é sabedoria. Você sabe que a verdade raramente é simples.`,
+                traits: ['Senso de justiça', 'Charme natural', 'Diplomacia refinada', 'Apreciação estética', 'Capacidade de parceria'],
+                shadow: 'Sua sombra libriana pode se manifestar como indecisão crônica, dependência excessiva de aprovação externa ou tendência a evitar conflitos necessários em nome de uma paz falsa.',
+                lifeLesson: 'Sua lição é aprender que verdadeira harmonia às vezes exige confronto, e que seu próprio centro é mais importante que agradar a todos.'
+            },
+            'Escorpião': {
+                short: 'O Alquimista das Sombras',
+                full: `Você é o mergulhador das profundezas, aquele que não tem medo do escuro porque sabe que é lá que se encontram os maiores tesouros. Escorpião representa a morte que antecede o renascimento, a transformação radical do ser.
+
+Sua essência solar em Escorpião lhe confere uma intensidade que não pode ser diluída. Você não conhece meios-termos — ama profundamente, sente intensamente, vive completamente. Para você, a superficialidade é uma forma de morte.
+
+O poder escorpiano é regenerativo. Você já morreu e renasceu várias vezes nesta vida, e cada vez emergiu mais forte. Sua capacidade de transformação é seu maior dom, e sua recusa em aceitar qualquer coisa menos que a verdade absoluta é sua marca registrada.`,
+                traits: ['Intensidade transformadora', 'Lealdade absoluta', 'Poder regenerativo', 'Intuição penetrante', 'Magnetismo profundo'],
+                shadow: 'Sua sombra escorpiana pode se manifestar como ciúme destrutivo, sede de controle ou tendência a usar seu conhecimento das fraquezas alheias como arma.',
+                lifeLesson: 'Sua lição é aprender que vulnerabilidade não é fraqueza, que perdoar liberta você mais do que ao outro, e que o maior poder é o de transformar a si mesmo.'
+            },
+            'Sagitário': {
+                short: 'O Explorador Filosófico',
+                full: `Você é o arqueiro cósmico, aquele cuja flecha sempre aponta para horizontes mais amplos. Sagitário representa a busca pelo significado, a jornada que é mais importante que o destino.
+
+Sua essência solar em Sagitário lhe confere um otimismo que não é ingenuidade — é fé. Você acredita na bondade fundamental da vida porque já vislumbrou verdades que transcendem as aparências.
+
+A liberdade sagitariana é sagrada. Você precisa de espaço para explorar, física e mentalmente. Sua mente é uma viajante que não reconhece fronteiras, e seu espírito é um estudante eterno da grande escola da vida.`,
+                traits: ['Otimismo contagiante', 'Sabedoria filosófica', 'Espírito aventureiro', 'Honestidade radical', 'Visão expansiva'],
+                shadow: 'Sua sombra sagitariana pode se manifestar como irresponsabilidade, promessas que não consegue cumprir ou tendência a fugir quando a vida exige comprometimento.',
+                lifeLesson: 'Sua lição é aprender que a maior aventura pode estar em ficar, que profundidade é tão valiosa quanto amplitude, e que a verdade também pode ferir.'
+            },
+            'Capricórnio': {
+                short: 'O Mestre do Tempo',
+                full: `Você é o escalador da montanha cósmica, aquele que entende que as maiores conquistas exigem paciência, disciplina e visão de longo prazo. Capricórnio representa a mestria que vem através do tempo e da experiência.
+
+Sua essência solar em Capricórnio lhe confere uma maturidade que muitas vezes parece além dos seus anos. Você nasceu com uma compreensão instintiva de estrutura, responsabilidade e legado. Você não constrói para hoje — constrói para as gerações.
+
+A ambição capricorniana é frequentemente mal compreendida. Você não busca poder por ego, mas porque reconhece que posições de influência permitem criar mudanças duradouras. Seu sucesso é um serviço ao mundo.`,
+                traits: ['Disciplina inabalável', 'Visão estratégica', 'Integridade sólida', 'Resiliência admirável', 'Sabedoria prática'],
+                shadow: 'Sua sombra capricorniana pode se manifestar como rigidez emocional, workaholism ou tendência a valorizar conquistas externas em detrimento de conexões humanas.',
+                lifeLesson: 'Sua lição é aprender que vulnerabilidade é coragem, que pedir ajuda não é fraqueza, e que o topo da montanha é solitário se você deixou todos para trás na subida.'
+            },
+            'Aquário': {
+                short: 'O Visionário Revolucionário',
+                full: `Você é o portador de água cósmica, aquele que derrama conhecimento e inovação sobre a humanidade. Aquário representa o futuro que já existe nas mentes dos visionários antes de se manifestar no mundo.
+
+Sua essência solar em Aquário lhe confere uma perspectiva única — você vê o mundo de uma altitude que outros não alcançam. Isso às vezes pode fazer você se sentir estrangeiro em sua própria espécie, mas é exatamente essa distância que permite sua visão revolucionária.
+
+A liberdade aquariana é diferente — é a liberdade de pensamento. Você se recusa a aceitar verdades apenas porque são tradicionais, e sua mente questionadora é a semente de toda evolução social.`,
+                traits: ['Originalidade radical', 'Consciência humanitária', 'Independência mental', 'Visão futurista', 'Fraternidade universal'],
+                shadow: 'Sua sombra aquariana pode se manifestar como frieza emocional, arrogância intelectual ou tendência a amar a humanidade enquanto negligencia os humanos ao seu redor.',
+                lifeLesson: 'Sua lição é aprender que a revolução mais importante é interior, que conexão emocional não ameaça sua liberdade, e que você pode ser único sem ser isolado.'
+            },
+            'Peixes': {
+                short: 'O Místico Oceânico',
+                full: `Você é o último signo do zodíaco, aquele que carrega dentro de si a memória de todos os outros. Peixes representa a dissolução do ego no oceano cósmico, a compaixão que não conhece fronteiras e a arte como portal para o divino.
+
+Sua essência solar em Peixes lhe confere uma sensibilidade que pode ser tanto bênção quanto fardo. Você absorve as emoções do ambiente como uma esponja, e seus limites entre eu e outro são naturalmente permeáveis.
+
+A criatividade pisciana é canalização pura. Você não cria — você permite que algo maior se expresse através de você. Sua conexão com o inconsciente coletivo faz de você um artista, curador e sonhador nato.`,
+                traits: ['Compaixão infinita', 'Intuição mística', 'Criatividade transcendente', 'Sensibilidade artística', 'Capacidade de cura'],
+                shadow: 'Sua sombra pisciana pode se manifestar como escapismo, vitimização ou tendência a se perder nos outros em vez de desenvolver sua própria identidade.',
+                lifeLesson: 'Sua lição é aprender a ser compassivo sem ser sugado, a sonhar sem fugir da realidade, e a reconhecer que você também merece a compaixão que dá aos outros.'
+            }
+        };
+
+        const moonDescriptions = {
+            'Áries': 'Suas emoções são vulcânicas — surgem rapidamente, queimam intensamente e se dissipam com a mesma velocidade. Você precisa de ação para processar sentimentos. Ficar parado quando está emocionalmente ativado é quase impossível. Sua honestidade emocional é refrescante; você não esconde o que sente. O desafio é aprender a pausar entre o sentir e o reagir.',
+            'Touro': 'Você processa emoções lentamente, como a terra absorve água. Precisa de tempo para sentir, e isso não é lentidão — é profundidade. Busca segurança emocional através do conforto físico; um abraço, uma boa refeição, um ambiente bonito podem restaurar seu equilíbrio. Sua constância emocional é um porto seguro para os outros.',
+            'Gêmeos': 'Você pensa seus sentimentos antes de senti-los. Sua mente precisa nomear e entender cada emoção. Conversar sobre o que sente é essencial para seu processamento emocional. Pode parecer leve demais, mas na verdade você está tentando criar ordem no caos interior através das palavras.',
+            'Câncer': 'Suas emoções são profundas como o oceano e igualmente sujeitas às marés. Você sente tudo intensamente e tem memória emocional de elefante. O lar é seu santuário, e você cuida dos outros como forma de cuidar de si mesmo. Sua intuição emocional é quase sobrenatural.',
+            'Leão': 'Você precisa expressar suas emoções de forma dramática e criativa. Guardar sentimentos faz você murchar. Busca reconhecimento emocional e não há vergonha nisso — seu coração é generoso e merece ser celebrado. Quando ama, ama com todo o teatro que a vida merece.',
+            'Virgem': 'Você analisa suas emoções, às vezes até demais. Existe um crítico interno que julga cada sentimento antes de permiti-lo. Expressa amor através de atos de serviço, e cuidar dos detalhes práticos da vida de quem ama é sua linguagem do amor. Precisa aprender que sentir não requer justificativa.',
+            'Libra': 'Você busca equilíbrio emocional e harmonia nos relacionamentos acima de tudo. Conflito emocional te desestabiliza profundamente. Pode ter tendência a moldar suas emoções ao que os outros esperam. Seu desafio é honrar seus próprios sentimentos mesmo quando eles criam desconforto.',
+            'Escorpião': 'Suas emoções são intensas, profundas e absolutamente não-negociáveis. Você sente tudo ou nada. Tem medo de vulnerabilidade, mas ansia por conexão total. Quando confia, confia completamente. Quando se sente traído, a ferida vai fundo. Sua capacidade de transformação emocional é seu superpoder.',
+            'Sagitário': 'Você precisa de liberdade emocional para se sentir seguro. Sentimentos densos demais podem fazer você querer fugir. Processa emoções através da filosofia, humor e movimento. Seu otimismo emocional é genuíno, mas às vezes pode mascarar dores que precisam ser sentidas.',
+            'Capricórnio': 'Você controla suas emoções, às vezes até reprimi-las. Existe um medo de ser visto como fraco. Expressa amor através de responsabilidade e presença constante. Pode demorar anos para se abrir, mas quando o faz, sua lealdade emocional é para sempre.',
+            'Aquário': 'Você observa suas emoções de uma certa distância, como se fossem fenômenos interessantes a serem estudados. Isso não significa que não sente — significa que sua forma de processar é diferente. Precisa de espaço emocional e detesta sentir-se sufocado. Sua amizade é sua forma mais natural de amor.',
+            'Peixes': 'Você absorve as emoções do ambiente como uma esponja. Às vezes não sabe onde suas emoções terminam e as dos outros começam. Sua compaixão é oceânica. Precisa de tempo sozinho para limpar sua energia emocional. Arte, música e água são seus bálsamos naturais.'
+        };
+
+        const ascendantDescriptions = {
+            'Áries': 'Você entra no mundo como um guerreiro — direto, energético, impossível de ignorar. Sua primeira impressão é de alguém que sabe o que quer. Pode parecer mais agressivo ou competitivo do que realmente é por dentro. Seu corpo responde rapidamente a estímulos e você tem uma presença física marcante.',
+            'Touro': 'Você transmite calma e solidez. As pessoas se sentem seguras perto de você. Pode parecer mais teimoso ou lento do que é internamente. Seu corpo tende a apreciar conforto e beleza, e você provavelmente tem uma voz ou presença agradável. A primeira impressão é de alguém confiável.',
+            'Gêmeos': 'Você parece jovem, curioso e mentalmente ágil. As pessoas te veem como comunicativo e interessante. Pode parecer mais superficial ou disperso do que realmente é. Seus olhos e mãos são expressivos, e você provavelmente gesticula muito quando fala. A primeira impressão é de alguém inteligente e versátil.',
+            'Câncer': 'Você transmite acolhimento e sensibilidade. As pessoas se sentem cuidadas por você. Pode parecer mais vulnerável ou emocional do que é internamente. Seu rosto é expressivo e você provavelmente tem algo de maternal/paternal em sua presença. A primeira impressão é de alguém que se importa.',
+            'Leão': 'Você entra em uma sala e algo muda — sua presença é magnética. As pessoas te veem como confiante e especial. Pode parecer mais orgulhoso ou dramático do que é por dentro. Provavelmente tem algo marcante na aparência, talvez cabelos expressivos ou postura régia. A primeira impressão é de realeza.',
+            'Virgem': 'Você transmite competência e modéstia. As pessoas te veem como organizado e prestativo. Pode parecer mais crítico ou reservado do que realmente é. Provavelmente se veste de forma limpa e prática. Sua primeira impressão é de alguém que tem tudo sob controle.',
+            'Libra': 'Você é naturalmente charmoso e diplomático. As pessoas te veem como elegante e agradável. Pode parecer mais indeciso ou superficial do que é internamente. Provavelmente tem senso estético apurado e sabe se apresentar. A primeira impressão é de alguém refinado e sociável.',
+            'Escorpião': 'Você emana intensidade e mistério. As pessoas te veem como profundo e um pouco intimidador. Pode parecer mais sombrio ou secreto do que é por dentro. Seus olhos são provavelmente penetrantes. A primeira impressão é de alguém que não deve ser subestimado.',
+            'Sagitário': 'Você transmite otimismo e aventura. As pessoas te veem como filosófico e bem-humorado. Pode parecer mais irresponsável ou inquieto do que é internamente. Provavelmente tem algo atlético ou expansivo no corpo. A primeira impressão é de alguém que sabe aproveitar a vida.',
+            'Capricórnio': 'Você transmite seriedade e ambição. As pessoas te veem como maduro e responsável. Pode parecer mais frio ou distante do que é por dentro. Provavelmente tem uma estrutura óssea marcante e envelhece bem. A primeira impressão é de alguém que vai longe na vida.',
+            'Aquário': 'Você parece único e um pouco excêntrico. As pessoas te veem como diferente e interessante. Pode parecer mais distante ou estranho do que é internamente. Provavelmente tem algo incomum no estilo ou aparência. A primeira impressão é de alguém que marcha ao ritmo do próprio tambor.',
+            'Peixes': 'Você transmite sensibilidade e mistério suave. As pessoas te veem como artístico e compassivo. Pode parecer mais sonhador ou confuso do que é por dentro. Provavelmente tem olhos expressivos e algo etéreo na presença. A primeira impressão é de alguém de outro mundo.'
+        };
+
+        const planetMeanings = {
+            'Mercúrio': 'Como você pensa e se comunica',
+            'Vênus': 'Como você ama e valoriza',
+            'Marte': 'Como você age e deseja',
+            'Júpiter': 'Como você expande e tem fé',
+            'Saturno': 'Onde você amadurece e enfrenta desafios',
+            'Urano': 'Onde você inova e se rebela',
+            'Netuno': 'Onde você sonha e transcende',
+            'Plutão': 'Onde você transforma e renasce'
+        };
+
+        const houseNames = [
+            'Casa do Eu', 'Casa dos Valores', 'Casa da Comunicação', 'Casa do Lar',
+            'Casa da Criatividade', 'Casa do Serviço', 'Casa dos Relacionamentos', 'Casa das Transformações',
+            'Casa da Expansão', 'Casa da Carreira', 'Casa dos Grupos', 'Casa da Espiritualidade'
+        ];
+
+        const houseThemes = [
+            'identidade, aparência, primeiras impressões',
+            'dinheiro, posses, autoestima, valores',
+            'comunicação, irmãos, aprendizado, vizinhança',
+            'lar, família, raízes, ancestralidade',
+            'criatividade, romance, filhos, diversão',
+            'trabalho, saúde, rotina, serviço',
+            'parcerias, casamento, contratos, inimigos declarados',
+            'sexo, morte, heranças, transformações profundas',
+            'filosofia, viagens longas, ensino superior, crenças',
+            'carreira, reputação, status, propósito público',
+            'amigos, grupos, esperanças, causas humanitárias',
+            'espiritualidade, isolamento, inconsciente, karma'
+        ];
+
+        const loadingMessages = [
+            'Calculando posições planetárias',
+            'Analisando aspectos cósmicos',
+            'Interpretando as casas astrológicas',
+            'Decifrando os padrões estelares',
+            'Consultando a sabedoria ancestral',
+            'Revelando os segredos do seu mapa'
+        ];
+
+        // ==========================================
+        // CALCULATION FUNCTIONS
+        // ==========================================
+
+        function createStarfield() {
+            const starfield = document.getElementById('starfield');
+            const starCount = 200;
+            
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 100 + '%';
+                star.style.width = Math.random() * 3 + 1 + 'px';
+                star.style.height = star.style.width;
+                star.style.setProperty('--duration', (Math.random() * 3 + 2) + 's');
+                star.style.setProperty('--opacity', Math.random() * 0.5 + 0.5);
+                star.style.animationDelay = Math.random() * 3 + 's';
+                starfield.appendChild(star);
+            }
+        }
+
+        function getSunSign(date) {
+            const month = date.getMonth() + 1;
+            const day = date.getDate();
+            const dateNum = month * 100 + day;
+            
+            for (let sign of zodiacSigns) {
+                if (sign.dates[0] <= sign.dates[1]) {
+                    if (dateNum >= sign.dates[0] && dateNum <= sign.dates[1]) return sign;
+                } else {
+                    if (dateNum >= sign.dates[0] || dateNum <= sign.dates[1]) return sign;
+                }
+            }
+            return zodiacSigns[9];
+        }
+
+        function getSignFromSeed(seed) {
+            return zodiacSigns[Math.abs(seed) % 12];
+        }
+
+        function generatePlacements(birthDate, birthTime) {
+            const date = new Date(birthDate);
+            const hours = parseInt(birthTime.split(':')[0]);
+            const minutes = parseInt(birthTime.split(':')[1]);
+            const day = date.getDate();
+            const month = date.getMonth();
+            const year = date.getFullYear();
+
+            const sun = getSunSign(date);
+            const moon = getSignFromSeed(hours * 31 + day);
+            const ascendant = getSignFromSeed(hours * 60 + minutes + month);
+            const mercury = getSignFromSeed(day + month * 3);
+            const venus = getSignFromSeed(day * 2 + month);
+            const mars = getSignFromSeed(day + hours);
+            const jupiter = getSignFromSeed(year % 12);
+            const saturn = getSignFromSeed((year + 3) % 12);
+            const uranus = getSignFromSeed((year + 7) % 12);
+            const neptune = getSignFromSeed((year + 5) % 12);
+            const pluto = getSignFromSeed((year + 9) % 12);
+
+            const houses = [];
+            for (let i = 0; i < 12; i++) {
+                houses.push(getSignFromSeed(hours + minutes + i * 2 + month));
+            }
+
+            return { sun, moon, ascendant, mercury, venus, mars, jupiter, saturn, uranus, neptune, pluto, houses };
+        }
+
+        function calculateElements(placements) {
+            const elements = { Fogo: 0, Terra: 0, Ar: 0, Água: 0 };
+            const planets = ['sun', 'moon', 'ascendant', 'mercury', 'venus', 'mars', 'jupiter'];
+            
+            planets.forEach(p => {
+                if (placements[p]) {
+                    elements[placements[p].element]++;
+                }
+            });
+            
+            return elements;
+        }
+
+        function calculateModalities(placements) {
+            const modalities = { Cardinal: 0, Fixo: 0, Mutável: 0 };
+            const planets = ['sun', 'moon', 'ascendant', 'mercury', 'venus', 'mars'];
+            
+            planets.forEach(p => {
+                if (placements[p]) {
+                    modalities[placements[p].modality]++;
+                }
+            });
+            
+            return modalities;
+        }
+
+        // ==========================================
+        // RENDER FUNCTIONS
+        // ==========================================
+
+        function generateNatalChart(placements) {
+            const chart = document.getElementById('natalChart');
+            const sunIndex = zodiacSigns.findIndex(s => s.name === placements.sun.name);
+            const moonIndex = zodiacSigns.findIndex(s => s.name === placements.moon.name);
+            const ascIndex = zodiacSigns.findIndex(s => s.name === placements.ascendant.name);
+
+            chart.innerHTML = `
+                <defs>
+                    <linearGradient id="chartGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#D4AF37"/>
+                        <stop offset="100%" style="stop-color:#8B7355"/>
+                    </linearGradient>
+                    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" style="stop-color:#D4AF37;stop-opacity:0.2"/>
+                        <stop offset="100%" style="stop-color:#D4AF37;stop-opacity:0"/>
+                    </radialGradient>
+                </defs>
+                
+                <circle cx="200" cy="200" r="195" fill="url(#centerGlow)"/>
+                <circle cx="200" cy="200" r="185" fill="none" stroke="url(#chartGold)" stroke-width="2"/>
+                <circle cx="200" cy="200" r="150" fill="none" stroke="url(#chartGold)" stroke-width="1" opacity="0.5"/>
+                <circle cx="200" cy="200" r="110" fill="none" stroke="url(#chartGold)" stroke-width="1" opacity="0.3"/>
+                <circle cx="200" cy="200" r="70" fill="none" stroke="url(#chartGold)" stroke-width="1" opacity="0.2"/>
+                
+                ${[...Array(12)].map((_, i) => {
+                    const angle = (i * 30 - 90) * Math.PI / 180;
+                    const x1 = 200 + 70 * Math.cos(angle);
+                    const y1 = 200 + 70 * Math.sin(angle);
+                    const x2 = 200 + 185 * Math.cos(angle);
+                    const y2 = 200 + 185 * Math.sin(angle);
+                    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#D4AF37" stroke-width="0.5" opacity="0.3"/>`;
+                }).join('')}
+                
+                ${zodiacSigns.map((sign, i) => {
+                    const angle = (i * 30 + 15 - 90) * Math.PI / 180;
+                    const x = 200 + 167 * Math.cos(angle);
+                    const y = 200 + 167 * Math.sin(angle) + 6;
+                    return `<text x="${x}" y="${y}" fill="#D4AF37" font-size="18" text-anchor="middle" font-family="serif">${sign.symbol}</text>`;
+                }).join('')}
+                
+                ${(() => {
+                    const sunAngle = (sunIndex * 30 + 15 - 90) * Math.PI / 180;
+                    const moonAngle = (moonIndex * 30 + 15 - 90) * Math.PI / 180;
+                    const ascAngle = (ascIndex * 30 + 15 - 90) * Math.PI / 180;
+                    
+                    return `
+                        <circle cx="${200 + 130 * Math.cos(sunAngle)}" cy="${200 + 130 * Math.sin(sunAngle)}" r="14" fill="#D4AF37"/>
+                        <text x="${200 + 130 * Math.cos(sunAngle)}" y="${200 + 130 * Math.sin(sunAngle) + 6}" fill="#1a0a2e" font-size="16" text-anchor="middle" font-weight="bold">☉</text>
+                        
+                        <circle cx="${200 + 95 * Math.cos(moonAngle)}" cy="${200 + 95 * Math.sin(moonAngle)}" r="12" fill="#C0C0C0"/>
+                        <text x="${200 + 95 * Math.cos(moonAngle)}" y="${200 + 95 * Math.sin(moonAngle) + 5}" fill="#1a0a2e" font-size="14" text-anchor="middle" font-weight="bold">☽</text>
+                        
+                        <polygon points="${200 + 185 * Math.cos(ascAngle)},${200 + 185 * Math.sin(ascAngle)} ${200 + 198 * Math.cos(ascAngle - 0.12)},${200 + 198 * Math.sin(ascAngle - 0.12)} ${200 + 198 * Math.cos(ascAngle + 0.12)},${200 + 198 * Math.sin(ascAngle + 0.12)}" fill="#ff6b9d"/>
+                    `;
+                })()}
+                
+                <circle cx="200" cy="200" r="30" fill="url(#chartGold)" opacity="0.7"/>
+                <circle cx="200" cy="200" r="18" fill="#F4E4BC"/>
+            `;
+        }
+
+        function renderBigThree(placements) {
+            const grid = document.getElementById('bigThreeGrid');
+            grid.innerHTML = `
+                <div class="big-three-card">
+                    <span class="big-three-icon">☉</span>
+                    <div class="big-three-label">Sol</div>
+                    <div class="big-three-sign">${placements.sun.name}</div>
+                    <div class="big-three-symbol">${placements.sun.symbol}</div>
+                </div>
+                <div class="big-three-card">
+                    <span class="big-three-icon">☽</span>
+                    <div class="big-three-label">Lua</div>
+                    <div class="big-three-sign">${placements.moon.name}</div>
+                    <div class="big-three-symbol">${placements.moon.symbol}</div>
+                </div>
+                <div class="big-three-card">
+                    <span class="big-three-icon">↑</span>
+                    <div class="big-three-label">Ascendente</div>
+                    <div class="big-three-sign">${placements.ascendant.name}</div>
+                    <div class="big-three-symbol">${placements.ascendant.symbol}</div>
+                </div>
+            `;
+        }
+
+        function renderSunSection(sign) {
+            const data = sunDescriptions[sign.name];
+            document.getElementById('sunSection').innerHTML = `
+                <section class="detail-section">
+                    <div class="detail-header">
+                        <div class="detail-icon">☉</div>
+                        <div class="detail-title-group">
+                            <h3 class="detail-title">Sol em ${sign.name} ${sign.symbol}</h3>
+                            <p class="detail-subtitle">${data.short}</p>
+                        </div>
+                    </div>
+                    <div class="detail-content">
+                        ${data.full.split('\n\n').map(p => `<p>${p}</p>`).join('')}
+                        
+                        <div class="trait-list">
+                            ${data.traits.map(t => `
+                                <div class="trait-item">
+                                    <span class="trait-icon">✧</span>
+                                    <span>${t}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                        
+                        <div class="highlight-box">
+                            <strong>Sua Sombra:</strong> ${data.shadow}
+                        </div>
+                        
+                        <p><strong>Lição de Vida:</strong> ${data.lifeLesson}</p>
+                    </div>
+                </section>
+            `;
+        }
+
+        function renderMoonSection(sign) {
+            document.getElementById('moonSection').innerHTML = `
+                <section class="detail-section">
+                    <div class="detail-header">
+                        <div class="detail-icon">☽</div>
+                        <div class="detail-title-group">
+                            <h3 class="detail-title">Lua em ${sign.name} ${sign.symbol}</h3>
+                            <p class="detail-subtitle">Seu Mundo Emocional Interior</p>
+                        </div>
+                    </div>
+                    <div class="detail-content">
+                        <p>${moonDescriptions[sign.name]}</p>
+                        
+                        <div class="highlight-box">
+                            A Lua representa sua natureza emocional mais íntima — como você se sente verdadeiramente quando ninguém está olhando. É sua vida interior, suas necessidades de segurança e conforto, e a forma como você nutre a si mesmo e aos outros.
+                        </div>
+                        
+                        <p><strong>Elemento Lunar:</strong> ${sign.element} — ${
+                            sign.element === 'Fogo' ? 'Suas emoções são expressivas, apaixonadas e diretas. Você precisa de ação e movimento para processar o que sente.' :
+                            sign.element === 'Terra' ? 'Suas emoções são estáveis, sensoriais e práticas. Você processa sentimentos através do corpo e do mundo material.' :
+                            sign.element === 'Ar' ? 'Suas emoções passam pelo filtro mental. Você precisa entender e comunicar o que sente para processá-lo.' :
+                            'Suas emoções são profundas, intuitivas e permeáveis. Você absorve os sentimentos do ambiente ao seu redor.'
+                        }</p>
+                    </div>
+                </section>
+            `;
+        }
+
+        function renderAscendantSection(sign) {
+            document.getElementById('ascendantSection').innerHTML = `
+                <section class="detail-section">
+                    <div class="detail-header">
+                        <div class="detail-icon">↑</div>
+                        <div class="detail-title-group">
+                            <h3 class="detail-title">Ascendente em ${sign.name} ${sign.symbol}</h3>
+                            <p class="detail-subtitle">Sua Máscara Social e Primeira Impressão</p>
+                        </div>
+                    </div>
+                    <div class="detail-content">
+                        <p>${ascendantDescriptions[sign.name]}</p>
+                        
+                        <div class="highlight-box">
+                            O Ascendente é o signo que estava nascendo no horizonte oriental no momento exato do seu nascimento. Representa como você se apresenta ao mundo, sua aparência física, e as primeiras impressões que causa. É a porta de entrada do seu mapa astral.
+                        </div>
+                        
+                        <p><strong>Regente do Ascendente:</strong> ${sign.ruler} — O planeta ${sign.ruler} ganha importância especial no seu mapa, influenciando sua jornada de vida e a forma como você navega pelo mundo.</p>
+                    </div>
+                </section>
+            `;
+        }
+
+        function renderPlanets(placements) {
+            const grid = document.getElementById('planetsGrid');
+            const planets = [
+                { key: 'mercury', symbol: '☿', name: 'Mercúrio' },
+                { key: 'venus', symbol: '♀', name: 'Vênus' },
+                { key: 'mars', symbol: '♂', name: 'Marte' },
+                { key: 'jupiter', symbol: '♃', name: 'Júpiter' },
+                { key: 'saturn', symbol: '♄', name: 'Saturno' },
+                { key: 'uranus', symbol: '♅', name: 'Urano' },
+                { key: 'neptune', symbol: '♆', name: 'Netuno' },
+                { key: 'pluto', symbol: '♇', name: 'Plutão' }
+            ];
+
+            grid.innerHTML = planets.map(p => {
+                const sign = placements[p.key];
+                return `
+                    <div class="planet-card">
+                        <div class="planet-header">
+                            <div class="planet-symbol">${p.symbol}</div>
+                            <div class="planet-info">
+                                <h4>${p.name}</h4>
+                                <span>${sign.symbol} ${sign.name}</span>
+                            </div>
+                        </div>
+                        <div class="planet-meaning">${planetMeanings[p.name]}</div>
+                        <p class="planet-description">${getPlanetDescription(p.name, sign)}</p>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function getPlanetDescription(planet, sign) {
+            const descriptions = {
+                'Mercúrio': {
+                    'Fogo': 'Sua mente é rápida, direta e cheia de entusiasmo. Você comunica com paixão e prefere ação a deliberação.',
+                    'Terra': 'Seu pensamento é prático, metódico e confiável. Você valoriza informações úteis e comunicação clara.',
+                    'Ar': 'Sua mente é versátil, curiosa e sociável. Você adora trocar ideias e aprende através do diálogo.',
+                    'Água': 'Seu pensamento é intuitivo, profundo e empático. Você absorve informações emocionalmente.'
+                },
+                'Vênus': {
+                    'Fogo': 'Você ama com paixão e intensidade. Busca aventura e excitação nos relacionamentos.',
+                    'Terra': 'Você ama com constância e sensualidade. Busca segurança e prazeres tangíveis.',
+                    'Ar': 'Você ama com a mente primeiro. Busca conexão intelectual e harmonia social.',
+                    'Água': 'Você ama profundamente e emocionalmente. Busca fusão e conexão soul-level.'
+                },
+                'Marte': {
+                    'Fogo': 'Você age com coragem, impulso e entusiasmo. Sua energia é explosiva e direta.',
+                    'Terra': 'Você age com persistência e determinação. Sua energia é constante e produtiva.',
+                    'Ar': 'Você age através de ideias e estratégias. Sua energia é mental e adaptável.',
+                    'Água': 'Você age através de instintos e emoções. Sua energia é fluida e intensa.'
+                },
+                'Júpiter': {
+                    'Fogo': 'Você expande através da ação e inspiração. Sua fé é entusiasta e contagiante.',
+                    'Terra': 'Você expande através de resultados tangíveis. Sua fé é prática e fundamentada.',
+                    'Ar': 'Você expande através de conhecimento e conexões. Sua fé é intelectual e social.',
+                    'Água': 'Você expande através de intuição e compaixão. Sua fé é emocional e espiritual.'
+                },
+                'Saturno': {
+                    'Fogo': 'Seus desafios envolvem controlar impulsos e desenvolver paciência duradoura.',
+                    'Terra': 'Seus desafios envolvem flexibilidade e desapego de segurança material.',
+                    'Ar': 'Seus desafios envolvem comprometimento e profundidade nas conexões.',
+                    'Água': 'Seus desafios envolvem limites emocionais e processamento de sentimentos.'
+                },
+                'Urano': {
+                    'Fogo': 'Você inova através de ação audaciosa e liderança revolucionária.',
+                    'Terra': 'Você inova através de mudanças práticas e novas formas de criar valor.',
+                    'Ar': 'Você inova através de ideias progressistas e conexões não-convencionais.',
+                    'Água': 'Você inova através de intuição e transformação emocional coletiva.'
+                },
+                'Netuno': {
+                    'Fogo': 'Seus sonhos são inspiradores e sua espiritualidade é ativa e criativa.',
+                    'Terra': 'Seus sonhos se manifestam no mundo material e sua espiritualidade é prática.',
+                    'Ar': 'Seus sonhos são comunicados através da arte e sua espiritualidade é mental.',
+                    'Água': 'Seus sonhos são profundamente místicos e sua espiritualidade é oceânica.'
+                },
+                'Plutão': {
+                    'Fogo': 'Suas transformações são intensas e renovam sua identidade e vontade.',
+                    'Terra': 'Suas transformações envolvem poder, recursos e valores fundamentais.',
+                    'Ar': 'Suas transformações envolvem pensamento, comunicação e relacionamentos.',
+                    'Água': 'Suas transformações são emocionais, profundas e regenerativas.'
+                }
+            };
+
+            return descriptions[planet]?.[sign.element] || 'Energia planetária expressada de forma única em seu mapa.';
+        }
+
+        function renderHouses(placements) {
+            const grid = document.getElementById('housesGrid');
+            grid.innerHTML = placements.houses.map((sign, i) => `
+                <div class="house-card">
+                    <div class="house-number">${i + 1}</div>
+                    <div class="house-name">${houseNames[i]}</div>
+                    <div class="house-sign">${sign.symbol} ${sign.name}</div>
+                    <p class="house-description">Temas de ${houseThemes[i]} são coloridos pela energia de ${sign.name}.</p>
+                </div>
+            `).join('');
+        }
+
+        function renderElements(placements) {
+            const elements = calculateElements(placements);
+            const total = Object.values(elements).reduce((a, b) => a + b, 0);
+            const dominant = Object.entries(elements).sort((a, b) => b[1] - a[1])[0];
+
+            document.getElementById('elementsGrid').innerHTML = `
+                <div class="element-card fire">
+                    <div class="element-icon">🔥</div>
+                    <div class="element-name">Fogo</div>
+                    <div class="element-count">${elements.Fogo}</div>
+                    <div class="element-bar"><div class="element-fill" style="width: ${(elements.Fogo/total)*100}%"></div></div>
+                </div>
+                <div class="element-card earth">
+                    <div class="element-icon">🌍</div>
+                    <div class="element-name">Terra</div>
+                    <div class="element-count">${elements.Terra}</div>
+                    <div class="element-bar"><div class="element-fill" style="width: ${(elements.Terra/total)*100}%"></div></div>
+                </div>
+                <div class="element-card air">
+                    <div class="element-icon">💨</div>
+                    <div class="element-name">Ar</div>
+                    <div class="element-count">${elements.Ar}</div>
+                    <div class="element-bar"><div class="element-fill" style="width: ${(elements.Ar/total)*100}%"></div></div>
+                </div>
+                <div class="element-card water">
+                    <div class="element-icon">💧</div>
+                    <div class="element-name">Água</div>
+                    <div class="element-count">${elements.Água}</div>
+                    <div class="element-bar"><div class="element-fill" style="width: ${(elements.Água/total)*100}%"></div></div>
+                </div>
+            `;
+
+            const elementAnalysis = {
+                'Fogo': 'Você é predominantemente guiado pelo elemento Fogo. Isso significa que entusiasmo, ação e inspiração são forças motrizes na sua vida. Você tende a agir primeiro e pensar depois, movido por impulsos autênticos. Seu desafio é desenvolver paciência e sustentabilidade.',
+                'Terra': 'Você é predominantemente guiado pelo elemento Terra. Isso significa que praticidade, estabilidade e resultados tangíveis são fundamentais para você. Você constrói com paciência e aprecia o mundo material. Seu desafio é desenvolver flexibilidade e abertura para mudanças.',
+                'Ar': 'Você é predominantemente guiado pelo elemento Ar. Isso significa que ideias, comunicação e conexões sociais são centrais na sua vida. Você processa o mundo mentalmente e valoriza o intercâmbio intelectual. Seu desafio é se conectar com emoções e necessidades físicas.',
+                'Água': 'Você é predominantemente guiado pelo elemento Água. Isso significa que emoções, intuição e profundidade emocional são forças centrais. Você sente intensamente e tem grande empatia. Seu desafio é desenvolver limites saudáveis e não se perder nos sentimentos dos outros.'
+            };
+
+            document.getElementById('elementAnalysis').innerHTML = `
+                <h4>Análise Elemental</h4>
+                <p>${elementAnalysis[dominant[0]]}</p>
+            `;
+        }
+
+        function renderModalities(placements) {
+            const modalities = calculateModalities(placements);
+            const signs = {
+                Cardinal: 'Áries, Câncer, Libra, Capricórnio',
+                Fixo: 'Touro, Leão, Escorpião, Aquário',
+                Mutável: 'Gêmeos, Virgem, Sagitário, Peixes'
+            };
+
+            document.getElementById('modalitiesGrid').innerHTML = Object.entries(modalities).map(([name, count]) => `
+                <div class="modality-card">
+                    <div class="modality-name">${name}</div>
+                    <div class="modality-count">${count}</div>
+                    <div class="modality-signs">${signs[name]}</div>
+                </div>
+            `).join('');
+        }
+
+        function renderAspects(placements) {
+            const aspects = [
+                { p1: 'Sol', p2: 'Lua', type: 'conjunction', symbol: '☌', meaning: 'Integração entre essência e emoções', class: 'harmonious' },
+                { p1: 'Vênus', p2: 'Marte', type: 'trine', symbol: '△', meaning: 'Harmonia entre amor e desejo', class: 'harmonious' },
+                { p1: 'Mercúrio', p2: 'Júpiter', type: 'sextile', symbol: '⚹', meaning: 'Expansão mental e comunicativa', class: 'harmonious' },
+                { p1: 'Sol', p2: 'Saturno', type: 'square', symbol: '□', meaning: 'Tensão entre expressão e limitação', class: 'challenging' },
+                { p1: 'Lua', p2: 'Plutão', type: 'opposition', symbol: '☍', meaning: 'Transformação emocional profunda', class: 'challenging' }
+            ];
+
+            document.getElementById('aspectsGrid').innerHTML = aspects.map(a => `
+                <div class="aspect-card ${a.class}">
+                    <div class="aspect-type">${a.symbol}</div>
+                    <div class="aspect-planets">
+                        <strong>${a.p1} ${a.type === 'conjunction' ? 'conjunção' : a.type === 'trine' ? 'trígono' : a.type === 'sextile' ? 'sextil' : a.type === 'square' ? 'quadratura' : 'oposição'} ${a.p2}</strong>
+                        <div class="aspect-name">${a.type === 'conjunction' ? 'União de energias' : a.type === 'trine' || a.type === 'sextile' ? 'Aspecto harmonioso' : 'Aspecto de tensão criativa'}</div>
+                    </div>
+                    <div class="aspect-meaning">${a.meaning}</div>
+                </div>
+            `).join('');
+        }
+
+        function renderLifeAreas(placements) {
+            const areas = [
+                { icon: '💕', title: 'Amor e Relacionamentos', content: `Com seu ${placements.venus.name} em Vênus e ${placements.houses[6]?.name || 'signos'} na Casa 7, você busca ${placements.venus.element === 'Fogo' ? 'paixão e aventura' : placements.venus.element === 'Terra' ? 'estabilidade e sensualidade' : placements.venus.element === 'Ar' ? 'conexão mental e social' : 'profundidade emocional'} nos relacionamentos. Seu padrão de atração tende a ser ${placements.venus.element === 'Fogo' ? 'intenso e imediato' : placements.venus.element === 'Terra' ? 'gradual e sensorial' : placements.venus.element === 'Ar' ? 'mental primeiro' : 'intuitivo e emocional'}. Você oferece ${placements.sun.element === 'Fogo' ? 'entusiasmo e lealdade apaixonada' : placements.sun.element === 'Terra' ? 'constância e presença sólida' : placements.sun.element === 'Ar' ? 'estímulo intelectual e liberdade' : 'cuidado profundo e empatia'}.` },
+                { icon: '💼', title: 'Carreira e Propósito', content: `Seu Meio do Céu em ${placements.houses[9]?.name || placements.sun.name} sugere uma vocação ligada a ${placements.houses[9]?.element === 'Fogo' ? 'liderança, empreendedorismo ou atividades que exigem coragem' : placements.houses[9]?.element === 'Terra' ? 'construção, finanças ou trabalho com resultados tangíveis' : placements.houses[9]?.element === 'Ar' ? 'comunicação, ensino ou conexões sociais' : 'cura, arte ou trabalho com o inconsciente'}. Com seu Sol em ${placements.sun.name}, você brilha quando pode ${sunDescriptions[placements.sun.name].traits[0].toLowerCase()}.` },
+                { icon: '💰', title: 'Dinheiro e Recursos', content: `Com ${placements.houses[1]?.name || placements.moon.name} na Casa 2, sua relação com dinheiro é ${placements.houses[1]?.element === 'Fogo' ? 'impulsiva mas generosa — você ganha e gasta com entusiasmo' : placements.houses[1]?.element === 'Terra' ? 'estável e consciente — você valoriza segurança financeira' : placements.houses[1]?.element === 'Ar' ? 'variável e flexível — dinheiro é meio, não fim' : 'emocional — suas finanças flutuam com seu estado emocional'}. Você valoriza ${placements.venus.element === 'Fogo' ? 'experiências acima de posses' : placements.venus.element === 'Terra' ? 'qualidade e coisas que duram' : placements.venus.element === 'Ar' ? 'liberdade e mobilidade' : 'significado emocional dos objetos'}.` },
+                { icon: '🧘', title: 'Espiritualidade e Crescimento', content: `Com ${placements.houses[11]?.name || placements.neptune.name} na Casa 12, sua espiritualidade se manifesta através de ${placements.neptune.element === 'Fogo' ? 'práticas ativas, rituais de movimento ou conexão com tradições guerreiras espirituais' : placements.neptune.element === 'Terra' ? 'conexão com a natureza, práticas corporais ou tradições ancestrais' : placements.neptune.element === 'Ar' ? 'estudo, meditação mental ou filosofia' : 'arte, música, sonhos ou práticas contemplativas'}. Seu caminho de crescimento envolve ${sunDescriptions[placements.sun.name].lifeLesson.toLowerCase()}.` }
+            ];
+
+            document.getElementById('lifeAreasContent').innerHTML = areas.map(a => `
+                <div class="life-area">
+                    <div class="life-area-header">
+                        <div class="life-area-icon">${a.icon}</div>
+                        <h4 class="life-area-title">${a.title}</h4>
+                    </div>
+                    <div class="life-area-content">
+                        <p>${a.content}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderTransits(placements) {
+            const transits = [
+                { title: 'Saturno em trânsito pela sua Casa 10', period: '2024-2026', desc: 'Período de consolidação profissional. Saturno pede maturidade e responsabilidade na carreira. É hora de colher o que plantou ou reconstruir sua reputação em bases mais sólidas.' },
+                { title: 'Júpiter em trânsito pelo seu signo solar', period: 'Próximos 12 meses', desc: 'Expansão e oportunidades chegam naturalmente. Este é um período de crescimento pessoal, sorte e novas possibilidades. Abra-se para o novo.' },
+                { title: 'Eclipse na sua Casa 7', period: 'Próximo eclipse', desc: 'Transformações significativas nos relacionamentos. Parcerias podem começar, terminar ou mudar de natureza. Preste atenção às pessoas que entram e saem da sua vida.' }
+            ];
+
+            document.getElementById('transitsContent').innerHTML = transits.map(t => `
+                <div class="transit-card">
+                    <div class="transit-header">
+                        <h4 class="transit-title">${t.title}</h4>
+                        <span class="transit-period">${t.period}</span>
+                    </div>
+                    <p class="transit-description">${t.desc}</p>
+                </div>
+            `).join('');
+        }
+
+        function renderStrengthsChallenges(placements) {
+            const strengths = [
+                `${sunDescriptions[placements.sun.name].traits[0]} — dom natural do seu Sol em ${placements.sun.name}`,
+                `Intuição emocional aguçada — presente lunar em ${placements.moon.name}`,
+                `${sunDescriptions[placements.sun.name].traits[2]} — característica marcante`,
+                `Capacidade de ${placements.ascendant.element === 'Fogo' ? 'inspirar e liderar' : placements.ascendant.element === 'Terra' ? 'construir e materializar' : placements.ascendant.element === 'Ar' ? 'conectar e comunicar' : 'curar e transformar'}`,
+                `Resiliência em áreas de ${placements.saturn?.name || 'Saturno'}`
+            ];
+
+            const challenges = [
+                `Tendência a ${sunDescriptions[placements.sun.name].shadow.split('.')[0].toLowerCase()}`,
+                `Necessidade de trabalhar ${placements.moon.element === 'Fogo' ? 'a paciência emocional' : placements.moon.element === 'Terra' ? 'a flexibilidade emocional' : placements.moon.element === 'Ar' ? 'a conexão com sentimentos' : 'os limites emocionais'}`,
+                `Equilibrar ${placements.sun.modality === 'Cardinal' ? 'iniciativa com conclusão' : placements.sun.modality === 'Fixo' ? 'persistência com adaptação' : 'versatilidade com foco'}`,
+                `Integrar sombra do ${placements.sun.name} em consciência`
+            ];
+
+            document.getElementById('scGrid').innerHTML = `
+                <div class="sc-card strengths">
+                    <h4 class="sc-title">✧ Suas Forças ✧</h4>
+                    <ul class="sc-list">
+                        ${strengths.map(s => `<li><span class="icon">✓</span> ${s}</li>`).join('')}
+                    </ul>
+                </div>
+                <div class="sc-card challenges">
+                    <h4 class="sc-title">✧ Seus Desafios ✧</h4>
+                    <ul class="sc-list">
+                        ${challenges.map(c => `<li><span class="icon">→</span> ${c}</li>`).join('')}
+                    </ul>
+                </div>
+            `;
+        }
+
+        // ==========================================
+        // FORM SUBMISSION
+        // ==========================================
+
+        document.getElementById('birthDataForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const birthDate = document.getElementById('birthDate').value;
+            const birthTime = document.getElementById('birthTime').value;
+            const birthCity = document.getElementById('birthCity').value;
+            
+            // Show loading
+            const overlay = document.getElementById('loadingOverlay');
+            const subtext = document.getElementById('loadingSubtext');
+            overlay.classList.add('active');
+            
+            let msgIndex = 0;
+            const msgInterval = setInterval(() => {
+                msgIndex = (msgIndex + 1) % loadingMessages.length;
+                subtext.textContent = loadingMessages[msgIndex];
+            }, 2000);
+
+            // Calculate
+            const placements = generatePlacements(birthDate, birthTime);
+            
+            setTimeout(() => {
+                clearInterval(msgInterval);
+                overlay.classList.remove('active');
+                
+                document.getElementById('formSection').style.display = 'none';
+                document.getElementById('hero').style.display = 'none';
+                
+                // Populate header
+                document.getElementById('userName').textContent = name;
+                const date = new Date(birthDate);
+                document.getElementById('birthInfo').innerHTML = `
+                    <span>📅 ${date.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
+                    <span>🕐 ${birthTime}</span>
+                    <span>📍 ${birthCity}</span>
+                `;
+                
+                // Render all sections
+                generateNatalChart(placements);
+                renderBigThree(placements);
+                renderSunSection(placements.sun);
+                renderMoonSection(placements.moon);
+                renderAscendantSection(placements.ascendant);
+                renderPlanets(placements);
+                renderHouses(placements);
+                renderElements(placements);
+                renderModalities(placements);
+                renderAspects(placements);
+                renderLifeAreas(placements);
+                renderTransits(placements);
+                renderStrengthsChallenges(placements);
+                
+                document.getElementById('resultSection').classList.add('active');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }, 4000);
+        });
+
+        // Initialize
+        createStarfield();
+    </script>
+
+
+</body></html>
